@@ -1,0 +1,1001 @@
+student_id,student_name,programme,semester,course_name,topic,quiz_attempts,questions_attempted,correct_answers,incorrect_answers,quiz_accuracy_percent,weakness_level,study_hours_per_week
+AIML0001,Student_0001,B.Tech CSE (AI & ML),8,Natural Language Processing,Text Processing,2,11,8,3,72.7,Low,20
+AIML0002,Student_0002,B.Tech CSE (AI & ML),3,Artificial Intelligence,Search Algorithms,1,7,0,7,0,High,22
+AIML0003,Student_0003,B.Tech CSE (AI & ML),7,Deep Learning,Neural Networks,1,5,2,3,40,High,21
+AIML0004,Student_0004,B.Tech CSE (AI & ML),3,Programming for Problem Solving,Loops and Conditions,2,10,8,2,80,Low,8
+AIML0005,Student_0005,B.Tech CSE (AI & ML),4,Machine Learning,Regression and Classification,2,7,7,0,100,Low,14
+AIML0006,Student_0006,B.Tech CSE (AI & ML),8,Computer Networks,TCP/IP Model,3,11,6,5,54.5,Medium,21
+AIML0007,Student_0007,B.Tech CSE (AI & ML),8,Mathematics for AI,Linear Algebra,2,11,4,7,36.4,High,7
+AIML0008,Student_0008,B.Tech CSE (AI & ML),5,Artificial Intelligence,Search Algorithms,1,6,6,0,100,Low,3
+AIML0009,Student_0009,B.Tech CSE (AI & ML),5,Database Management Systems,SQL and Joins,3,5,0,5,0,High,13
+AIML0010,Student_0010,B.Tech CSE (AI & ML),6,Artificial Intelligence,Search Algorithms,2,15,13,2,86.7,Low,14
+AIML0011,Student_0011,B.Tech CSE (AI & ML),2,Data Structures,Stacks and Queues,3,10,4,6,40,High,2
+AIML0012,Student_0012,B.Tech CSE (AI & ML),6,Programming for Problem Solving,Loops and Conditions,3,7,7,0,100,Low,6
+AIML0013,Student_0013,B.Tech CSE (AI & ML),1,Machine Learning,Regression and Classification,2,9,4,5,44.4,High,21
+AIML0014,Student_0014,B.Tech CSE (AI & ML),3,Mathematics for AI,Linear Algebra,3,6,3,3,50,Medium,23
+AIML0015,Student_0015,B.Tech CSE (AI & ML),7,Data Structures,Arrays and Linked Lists,3,10,10,0,100,Low,17
+AIML0016,Student_0016,B.Tech CSE (AI & ML),1,Programming for Problem Solving,Variables and Data Types,1,13,6,7,46.2,High,14
+AIML0017,Student_0017,B.Tech CSE (AI & ML),7,Machine Learning,Regression and Classification,3,10,6,4,60,Medium,10
+AIML0018,Student_0018,B.Tech CSE (AI & ML),1,Mathematics for AI,Linear Algebra,2,11,1,10,9.1,High,11
+AIML0019,Student_0019,B.Tech CSE (AI & ML),2,Computer Networks,TCP/IP Model,2,8,2,6,25,High,21
+AIML0020,Student_0020,B.Tech CSE (AI & ML),8,Object Oriented Programming,Inheritance and Polymorphism,2,9,5,4,55.6,Medium,16
+AIML0021,Student_0021,B.Tech CSE (AI & ML),6,Database Management Systems,SQL and Joins,2,11,5,6,45.5,High,18
+AIML0022,Student_0022,B.Tech CSE (AI & ML),4,Natural Language Processing,Text Processing,2,6,3,3,50,Medium,7
+AIML0023,Student_0023,B.Tech CSE (AI & ML),1,Programming for Problem Solving,Variables and Data Types,2,9,8,1,88.9,Low,25
+AIML0024,Student_0024,B.Tech CSE (AI & ML),6,Natural Language Processing,Text Processing,1,7,0,7,0,High,9
+AIML0025,Student_0025,B.Tech CSE (AI & ML),6,Database Management Systems,SQL and Joins,2,14,1,13,7.1,High,5
+AIML0026,Student_0026,B.Tech CSE (AI & ML),8,Artificial Intelligence,Search Algorithms,2,14,7,7,50,Medium,23
+AIML0027,Student_0027,B.Tech CSE (AI & ML),2,Natural Language Processing,Text Processing,2,11,3,8,27.3,High,6
+AIML0028,Student_0028,B.Tech CSE (AI & ML),5,Machine Learning,Regression and Classification,1,15,3,12,20,High,6
+AIML0029,Student_0029,B.Tech CSE (AI & ML),6,Object Oriented Programming,Inheritance and Polymorphism,2,14,14,0,100,Low,15
+AIML0030,Student_0030,B.Tech CSE (AI & ML),4,Programming for Problem Solving,Variables and Data Types,1,9,9,0,100,Low,7
+AIML0031,Student_0031,B.Tech CSE (AI & ML),8,Mathematics for AI,Linear Algebra,2,5,5,0,100,Low,13
+AIML0032,Student_0032,B.Tech CSE (AI & ML),3,Machine Learning,Regression and Classification,2,11,5,6,45.5,High,20
+AIML0033,Student_0033,B.Tech CSE (AI & ML),3,Programming for Problem Solving,Variables and Data Types,3,5,4,1,80,Low,2
+AIML0034,Student_0034,B.Tech CSE (AI & ML),8,Deep Learning,Neural Networks,1,6,2,4,33.3,High,17
+AIML0035,Student_0035,B.Tech CSE (AI & ML),5,Machine Learning,Regression and Classification,2,9,0,9,0,High,22
+AIML0036,Student_0036,B.Tech CSE (AI & ML),5,Mathematics for AI,Linear Algebra,1,8,0,8,0,High,18
+AIML0037,Student_0037,B.Tech CSE (AI & ML),5,Deep Learning,Neural Networks,2,8,8,0,100,Low,20
+AIML0038,Student_0038,B.Tech CSE (AI & ML),2,Artificial Intelligence,Search Algorithms,2,15,15,0,100,Low,24
+AIML0039,Student_0039,B.Tech CSE (AI & ML),7,Object Oriented Programming,Classes and Objects,3,5,3,2,60,Medium,21
+AIML0040,Student_0040,B.Tech CSE (AI & ML),4,Mathematics for AI,Linear Algebra,3,6,5,1,83.3,Low,21
+AIML0041,Student_0041,B.Tech CSE (AI & ML),6,Natural Language Processing,Text Processing,2,5,5,0,100,Low,21
+AIML0042,Student_0042,B.Tech CSE (AI & ML),6,Natural Language Processing,Text Processing,1,10,0,10,0,High,7
+AIML0043,Student_0043,B.Tech CSE (AI & ML),3,Data Structures,Arrays and Linked Lists,1,7,7,0,100,Low,6
+AIML0044,Student_0044,B.Tech CSE (AI & ML),8,Object Oriented Programming,Inheritance and Polymorphism,3,8,2,6,25,High,15
+AIML0045,Student_0045,B.Tech CSE (AI & ML),3,Natural Language Processing,Text Processing,1,8,1,7,12.5,High,24
+AIML0046,Student_0046,B.Tech CSE (AI & ML),8,Data Structures,Stacks and Queues,1,9,2,7,22.2,High,14
+AIML0047,Student_0047,B.Tech CSE (AI & ML),8,Natural Language Processing,Text Processing,3,10,9,1,90,Low,19
+AIML0048,Student_0048,B.Tech CSE (AI & ML),4,Computer Networks,TCP/IP Model,3,11,9,2,81.8,Low,23
+AIML0049,Student_0049,B.Tech CSE (AI & ML),8,Object Oriented Programming,Inheritance and Polymorphism,1,9,7,2,77.8,Low,3
+AIML0050,Student_0050,B.Tech CSE (AI & ML),5,Data Structures,Stacks and Queues,2,9,1,8,11.1,High,24
+AIML0051,Student_0051,B.Tech CSE (AI & ML),7,Machine Learning,Regression and Classification,3,7,6,1,85.7,Low,18
+AIML0052,Student_0052,B.Tech CSE (AI & ML),6,Object Oriented Programming,Classes and Objects,3,12,1,11,8.3,High,25
+AIML0053,Student_0053,B.Tech CSE (AI & ML),4,Object Oriented Programming,Classes and Objects,3,8,5,3,62.5,Medium,6
+AIML0054,Student_0054,B.Tech CSE (AI & ML),2,Data Structures,Arrays and Linked Lists,1,5,2,3,40,High,23
+AIML0055,Student_0055,B.Tech CSE (AI & ML),1,Artificial Intelligence,Search Algorithms,3,14,8,6,57.1,Medium,16
+AIML0056,Student_0056,B.Tech CSE (AI & ML),5,Deep Learning,Neural Networks,2,10,1,9,10,High,17
+AIML0057,Student_0057,B.Tech CSE (AI & ML),8,Object Oriented Programming,Inheritance and Polymorphism,3,8,1,7,12.5,High,13
+AIML0058,Student_0058,B.Tech CSE (AI & ML),6,Data Structures,Stacks and Queues,1,11,4,7,36.4,High,6
+AIML0059,Student_0059,B.Tech CSE (AI & ML),4,Machine Learning,Regression and Classification,1,5,4,1,80,Low,20
+AIML0060,Student_0060,B.Tech CSE (AI & ML),6,Mathematics for AI,Linear Algebra,3,13,12,1,92.3,Low,4
+AIML0061,Student_0061,B.Tech CSE (AI & ML),7,Deep Learning,Neural Networks,3,15,11,4,73.3,Low,23
+AIML0062,Student_0062,B.Tech CSE (AI & ML),8,Deep Learning,Neural Networks,1,10,8,2,80,Low,3
+AIML0063,Student_0063,B.Tech CSE (AI & ML),1,Data Structures,Arrays and Linked Lists,1,5,2,3,40,High,8
+AIML0064,Student_0064,B.Tech CSE (AI & ML),2,Mathematics for AI,Linear Algebra,3,7,7,0,100,Low,15
+AIML0065,Student_0065,B.Tech CSE (AI & ML),5,Data Structures,Stacks and Queues,1,5,1,4,20,High,5
+AIML0066,Student_0066,B.Tech CSE (AI & ML),1,Programming for Problem Solving,Loops and Conditions,2,12,1,11,8.3,High,9
+AIML0067,Student_0067,B.Tech CSE (AI & ML),5,Operating Systems,Processes and Threads,2,15,13,2,86.7,Low,21
+AIML0068,Student_0068,B.Tech CSE (AI & ML),5,Database Management Systems,SQL and Joins,1,12,2,10,16.7,High,6
+AIML0069,Student_0069,B.Tech CSE (AI & ML),1,Machine Learning,Regression and Classification,1,11,4,7,36.4,High,21
+AIML0070,Student_0070,B.Tech CSE (AI & ML),7,Database Management Systems,SQL and Joins,1,15,14,1,93.3,Low,3
+AIML0071,Student_0071,B.Tech CSE (AI & ML),3,Computer Networks,TCP/IP Model,1,8,7,1,87.5,Low,4
+AIML0072,Student_0072,B.Tech CSE (AI & ML),7,Object Oriented Programming,Classes and Objects,1,11,1,10,9.1,High,9
+AIML0073,Student_0073,B.Tech CSE (AI & ML),7,Mathematics for AI,Linear Algebra,1,14,6,8,42.9,High,5
+AIML0074,Student_0074,B.Tech CSE (AI & ML),8,Artificial Intelligence,Search Algorithms,2,13,10,3,76.9,Low,6
+AIML0075,Student_0075,B.Tech CSE (AI & ML),6,Computer Networks,TCP/IP Model,1,11,4,7,36.4,High,16
+AIML0076,Student_0076,B.Tech CSE (AI & ML),6,Artificial Intelligence,Search Algorithms,1,6,3,3,50,Medium,17
+AIML0077,Student_0077,B.Tech CSE (AI & ML),7,Deep Learning,Neural Networks,2,14,10,4,71.4,Low,9
+AIML0078,Student_0078,B.Tech CSE (AI & ML),7,Programming for Problem Solving,Loops and Conditions,2,12,4,8,33.3,High,23
+AIML0079,Student_0079,B.Tech CSE (AI & ML),1,Programming for Problem Solving,Loops and Conditions,2,6,2,4,33.3,High,17
+AIML0080,Student_0080,B.Tech CSE (AI & ML),5,Mathematics for AI,Linear Algebra,2,7,1,6,14.3,High,24
+AIML0081,Student_0081,B.Tech CSE (AI & ML),3,Deep Learning,Neural Networks,3,9,1,8,11.1,High,12
+AIML0082,Student_0082,B.Tech CSE (AI & ML),1,Natural Language Processing,Text Processing,2,12,7,5,58.3,Medium,11
+AIML0083,Student_0083,B.Tech CSE (AI & ML),6,Artificial Intelligence,Search Algorithms,3,6,1,5,16.7,High,21
+AIML0084,Student_0084,B.Tech CSE (AI & ML),3,Operating Systems,Processes and Threads,2,9,3,6,33.3,High,14
+AIML0085,Student_0085,B.Tech CSE (AI & ML),2,Object Oriented Programming,Classes and Objects,1,7,5,2,71.4,Low,9
+AIML0086,Student_0086,B.Tech CSE (AI & ML),1,Artificial Intelligence,Search Algorithms,2,10,6,4,60,Medium,20
+AIML0087,Student_0087,B.Tech CSE (AI & ML),3,Machine Learning,Regression and Classification,1,11,10,1,90.9,Low,3
+AIML0088,Student_0088,B.Tech CSE (AI & ML),2,Data Structures,Arrays and Linked Lists,2,13,12,1,92.3,Low,5
+AIML0089,Student_0089,B.Tech CSE (AI & ML),1,Artificial Intelligence,Search Algorithms,3,6,4,2,66.7,Medium,23
+AIML0090,Student_0090,B.Tech CSE (AI & ML),3,Machine Learning,Regression and Classification,3,7,6,1,85.7,Low,21
+AIML0091,Student_0091,B.Tech CSE (AI & ML),2,Database Management Systems,SQL and Joins,1,11,10,1,90.9,Low,12
+AIML0092,Student_0092,B.Tech CSE (AI & ML),4,Data Structures,Arrays and Linked Lists,1,14,13,1,92.9,Low,19
+AIML0093,Student_0093,B.Tech CSE (AI & ML),6,Database Management Systems,SQL and Joins,1,6,4,2,66.7,Medium,20
+AIML0094,Student_0094,B.Tech CSE (AI & ML),6,Operating Systems,Processes and Threads,2,14,12,2,85.7,Low,10
+AIML0095,Student_0095,B.Tech CSE (AI & ML),5,Machine Learning,Regression and Classification,3,5,1,4,20,High,20
+AIML0096,Student_0096,B.Tech CSE (AI & ML),3,Artificial Intelligence,Search Algorithms,3,7,2,5,28.6,High,14
+AIML0097,Student_0097,B.Tech CSE (AI & ML),8,Data Structures,Arrays and Linked Lists,2,13,8,5,61.5,Medium,5
+AIML0098,Student_0098,B.Tech CSE (AI & ML),7,Deep Learning,Neural Networks,2,7,0,7,0,High,17
+AIML0099,Student_0099,B.Tech CSE (AI & ML),8,Programming for Problem Solving,Loops and Conditions,2,12,5,7,41.7,High,24
+AIML0100,Student_0100,B.Tech CSE (AI & ML),7,Artificial Intelligence,Search Algorithms,2,14,1,13,7.1,High,11
+AIML0101,Student_0101,B.Tech CSE (AI & ML),2,Object Oriented Programming,Classes and Objects,3,12,2,10,16.7,High,20
+AIML0102,Student_0102,B.Tech CSE (AI & ML),6,Computer Networks,TCP/IP Model,1,13,4,9,30.8,High,12
+AIML0103,Student_0103,B.Tech CSE (AI & ML),4,Data Structures,Arrays and Linked Lists,2,9,3,6,33.3,High,2
+AIML0104,Student_0104,B.Tech CSE (AI & ML),5,Object Oriented Programming,Classes and Objects,1,14,6,8,42.9,High,11
+AIML0105,Student_0105,B.Tech CSE (AI & ML),6,Natural Language Processing,Text Processing,3,11,0,11,0,High,11
+AIML0106,Student_0106,B.Tech CSE (AI & ML),8,Programming for Problem Solving,Variables and Data Types,2,14,3,11,21.4,High,11
+AIML0107,Student_0107,B.Tech CSE (AI & ML),7,Artificial Intelligence,Search Algorithms,3,6,0,6,0,High,25
+AIML0108,Student_0108,B.Tech CSE (AI & ML),6,Programming for Problem Solving,Loops and Conditions,3,6,2,4,33.3,High,21
+AIML0109,Student_0109,B.Tech CSE (AI & ML),1,Object Oriented Programming,Inheritance and Polymorphism,2,15,4,11,26.7,High,4
+AIML0110,Student_0110,B.Tech CSE (AI & ML),1,Mathematics for AI,Linear Algebra,1,15,1,14,6.7,High,6
+AIML0111,Student_0111,B.Tech CSE (AI & ML),4,Operating Systems,Processes and Threads,3,11,11,0,100,Low,20
+AIML0112,Student_0112,B.Tech CSE (AI & ML),8,Artificial Intelligence,Search Algorithms,3,7,3,4,42.9,High,7
+AIML0113,Student_0113,B.Tech CSE (AI & ML),1,Artificial Intelligence,Search Algorithms,1,13,2,11,15.4,High,13
+AIML0114,Student_0114,B.Tech CSE (AI & ML),3,Data Structures,Arrays and Linked Lists,2,5,0,5,0,High,9
+AIML0115,Student_0115,B.Tech CSE (AI & ML),4,Database Management Systems,SQL and Joins,3,12,3,9,25,High,3
+AIML0116,Student_0116,B.Tech CSE (AI & ML),8,Natural Language Processing,Text Processing,1,15,4,11,26.7,High,23
+AIML0117,Student_0117,B.Tech CSE (AI & ML),4,Mathematics for AI,Linear Algebra,3,7,0,7,0,High,7
+AIML0118,Student_0118,B.Tech CSE (AI & ML),1,Operating Systems,Processes and Threads,3,6,2,4,33.3,High,14
+AIML0119,Student_0119,B.Tech CSE (AI & ML),2,Artificial Intelligence,Search Algorithms,2,6,1,5,16.7,High,22
+AIML0120,Student_0120,B.Tech CSE (AI & ML),2,Computer Networks,TCP/IP Model,1,10,10,0,100,Low,18
+AIML0121,Student_0121,B.Tech CSE (AI & ML),5,Artificial Intelligence,Search Algorithms,3,7,2,5,28.6,High,8
+AIML0122,Student_0122,B.Tech CSE (AI & ML),6,Artificial Intelligence,Search Algorithms,2,10,7,3,70,Low,14
+AIML0123,Student_0123,B.Tech CSE (AI & ML),7,Natural Language Processing,Text Processing,1,9,9,0,100,Low,22
+AIML0124,Student_0124,B.Tech CSE (AI & ML),2,Object Oriented Programming,Inheritance and Polymorphism,2,6,1,5,16.7,High,4
+AIML0125,Student_0125,B.Tech CSE (AI & ML),8,Operating Systems,Processes and Threads,1,15,15,0,100,Low,7
+AIML0126,Student_0126,B.Tech CSE (AI & ML),2,Mathematics for AI,Linear Algebra,3,15,13,2,86.7,Low,14
+AIML0127,Student_0127,B.Tech CSE (AI & ML),8,Database Management Systems,SQL and Joins,3,10,6,4,60,Medium,2
+AIML0128,Student_0128,B.Tech CSE (AI & ML),5,Machine Learning,Regression and Classification,3,8,3,5,37.5,High,3
+AIML0129,Student_0129,B.Tech CSE (AI & ML),4,Operating Systems,Processes and Threads,3,7,7,0,100,Low,23
+AIML0130,Student_0130,B.Tech CSE (AI & ML),7,Programming for Problem Solving,Loops and Conditions,3,13,11,2,84.6,Low,20
+AIML0131,Student_0131,B.Tech CSE (AI & ML),7,Artificial Intelligence,Search Algorithms,3,12,3,9,25,High,18
+AIML0132,Student_0132,B.Tech CSE (AI & ML),3,Natural Language Processing,Text Processing,1,13,4,9,30.8,High,6
+AIML0133,Student_0133,B.Tech CSE (AI & ML),2,Programming for Problem Solving,Loops and Conditions,2,13,10,3,76.9,Low,24
+AIML0134,Student_0134,B.Tech CSE (AI & ML),3,Artificial Intelligence,Search Algorithms,3,11,11,0,100,Low,24
+AIML0135,Student_0135,B.Tech CSE (AI & ML),5,Computer Networks,TCP/IP Model,1,6,2,4,33.3,High,4
+AIML0136,Student_0136,B.Tech CSE (AI & ML),5,Data Structures,Arrays and Linked Lists,2,15,6,9,40,High,21
+AIML0137,Student_0137,B.Tech CSE (AI & ML),7,Programming for Problem Solving,Loops and Conditions,2,8,5,3,62.5,Medium,18
+AIML0138,Student_0138,B.Tech CSE (AI & ML),8,Artificial Intelligence,Search Algorithms,1,12,10,2,83.3,Low,12
+AIML0139,Student_0139,B.Tech CSE (AI & ML),6,Data Structures,Stacks and Queues,1,9,0,9,0,High,22
+AIML0140,Student_0140,B.Tech CSE (AI & ML),6,Machine Learning,Regression and Classification,2,8,4,4,50,Medium,7
+AIML0141,Student_0141,B.Tech CSE (AI & ML),7,Programming for Problem Solving,Variables and Data Types,1,11,6,5,54.5,Medium,3
+AIML0142,Student_0142,B.Tech CSE (AI & ML),1,Machine Learning,Regression and Classification,2,13,11,2,84.6,Low,25
+AIML0143,Student_0143,B.Tech CSE (AI & ML),4,Machine Learning,Regression and Classification,1,10,5,5,50,Medium,19
+AIML0144,Student_0144,B.Tech CSE (AI & ML),6,Operating Systems,Processes and Threads,3,10,10,0,100,Low,4
+AIML0145,Student_0145,B.Tech CSE (AI & ML),5,Natural Language Processing,Text Processing,1,11,4,7,36.4,High,24
+AIML0146,Student_0146,B.Tech CSE (AI & ML),4,Computer Networks,TCP/IP Model,1,5,5,0,100,Low,17
+AIML0147,Student_0147,B.Tech CSE (AI & ML),1,Programming for Problem Solving,Variables and Data Types,3,11,9,2,81.8,Low,16
+AIML0148,Student_0148,B.Tech CSE (AI & ML),2,Object Oriented Programming,Classes and Objects,1,7,0,7,0,High,23
+AIML0149,Student_0149,B.Tech CSE (AI & ML),4,Operating Systems,Processes and Threads,3,7,5,2,71.4,Low,20
+AIML0150,Student_0150,B.Tech CSE (AI & ML),5,Natural Language Processing,Text Processing,2,12,1,11,8.3,High,21
+AIML0151,Student_0151,B.Tech CSE (AI & ML),5,Data Structures,Arrays and Linked Lists,1,10,9,1,90,Low,21
+AIML0152,Student_0152,B.Tech CSE (AI & ML),6,Object Oriented Programming,Inheritance and Polymorphism,2,12,8,4,66.7,Medium,11
+AIML0153,Student_0153,B.Tech CSE (AI & ML),4,Programming for Problem Solving,Loops and Conditions,1,11,3,8,27.3,High,19
+AIML0154,Student_0154,B.Tech CSE (AI & ML),4,Deep Learning,Neural Networks,1,9,4,5,44.4,High,20
+AIML0155,Student_0155,B.Tech CSE (AI & ML),3,Deep Learning,Neural Networks,1,10,0,10,0,High,21
+AIML0156,Student_0156,B.Tech CSE (AI & ML),7,Artificial Intelligence,Search Algorithms,1,9,3,6,33.3,High,20
+AIML0157,Student_0157,B.Tech CSE (AI & ML),6,Natural Language Processing,Text Processing,3,9,7,2,77.8,Low,2
+AIML0158,Student_0158,B.Tech CSE (AI & ML),7,Mathematics for AI,Linear Algebra,1,9,8,1,88.9,Low,15
+AIML0159,Student_0159,B.Tech CSE (AI & ML),6,Database Management Systems,SQL and Joins,3,11,9,2,81.8,Low,18
+AIML0160,Student_0160,B.Tech CSE (AI & ML),4,Data Structures,Stacks and Queues,1,11,4,7,36.4,High,6
+AIML0161,Student_0161,B.Tech CSE (AI & ML),3,Object Oriented Programming,Classes and Objects,1,8,5,3,62.5,Medium,12
+AIML0162,Student_0162,B.Tech CSE (AI & ML),3,Operating Systems,Processes and Threads,1,15,8,7,53.3,Medium,12
+AIML0163,Student_0163,B.Tech CSE (AI & ML),5,Deep Learning,Neural Networks,3,9,2,7,22.2,High,24
+AIML0164,Student_0164,B.Tech CSE (AI & ML),4,Data Structures,Stacks and Queues,2,14,12,2,85.7,Low,8
+AIML0165,Student_0165,B.Tech CSE (AI & ML),4,Object Oriented Programming,Classes and Objects,3,14,4,10,28.6,High,18
+AIML0166,Student_0166,B.Tech CSE (AI & ML),7,Programming for Problem Solving,Loops and Conditions,1,5,1,4,20,High,9
+AIML0167,Student_0167,B.Tech CSE (AI & ML),2,Operating Systems,Processes and Threads,3,10,0,10,0,High,12
+AIML0168,Student_0168,B.Tech CSE (AI & ML),7,Data Structures,Stacks and Queues,1,14,6,8,42.9,High,13
+AIML0169,Student_0169,B.Tech CSE (AI & ML),4,Artificial Intelligence,Search Algorithms,3,13,9,4,69.2,Medium,10
+AIML0170,Student_0170,B.Tech CSE (AI & ML),2,Mathematics for AI,Linear Algebra,2,11,3,8,27.3,High,9
+AIML0171,Student_0171,B.Tech CSE (AI & ML),7,Operating Systems,Processes and Threads,2,12,10,2,83.3,Low,3
+AIML0172,Student_0172,B.Tech CSE (AI & ML),7,Data Structures,Arrays and Linked Lists,2,13,8,5,61.5,Medium,12
+AIML0173,Student_0173,B.Tech CSE (AI & ML),6,Data Structures,Stacks and Queues,2,5,0,5,0,High,7
+AIML0174,Student_0174,B.Tech CSE (AI & ML),4,Object Oriented Programming,Inheritance and Polymorphism,1,12,4,8,33.3,High,17
+AIML0175,Student_0175,B.Tech CSE (AI & ML),4,Deep Learning,Neural Networks,1,7,2,5,28.6,High,14
+AIML0176,Student_0176,B.Tech CSE (AI & ML),2,Deep Learning,Neural Networks,1,11,1,10,9.1,High,25
+AIML0177,Student_0177,B.Tech CSE (AI & ML),3,Object Oriented Programming,Classes and Objects,1,8,7,1,87.5,Low,8
+AIML0178,Student_0178,B.Tech CSE (AI & ML),4,Object Oriented Programming,Inheritance and Polymorphism,3,5,3,2,60,Medium,20
+AIML0179,Student_0179,B.Tech CSE (AI & ML),2,Object Oriented Programming,Inheritance and Polymorphism,1,12,10,2,83.3,Low,5
+AIML0180,Student_0180,B.Tech CSE (AI & ML),7,Programming for Problem Solving,Variables and Data Types,2,8,7,1,87.5,Low,13
+AIML0181,Student_0181,B.Tech CSE (AI & ML),6,Machine Learning,Regression and Classification,2,15,4,11,26.7,High,16
+AIML0182,Student_0182,B.Tech CSE (AI & ML),7,Artificial Intelligence,Search Algorithms,1,13,5,8,38.5,High,10
+AIML0183,Student_0183,B.Tech CSE (AI & ML),4,Data Structures,Stacks and Queues,1,7,7,0,100,Low,13
+AIML0184,Student_0184,B.Tech CSE (AI & ML),4,Programming for Problem Solving,Variables and Data Types,1,6,2,4,33.3,High,17
+AIML0185,Student_0185,B.Tech CSE (AI & ML),2,Database Management Systems,SQL and Joins,2,6,5,1,83.3,Low,6
+AIML0186,Student_0186,B.Tech CSE (AI & ML),8,Natural Language Processing,Text Processing,1,8,7,1,87.5,Low,2
+AIML0187,Student_0187,B.Tech CSE (AI & ML),2,Programming for Problem Solving,Variables and Data Types,3,7,3,4,42.9,High,13
+AIML0188,Student_0188,B.Tech CSE (AI & ML),4,Artificial Intelligence,Search Algorithms,1,5,0,5,0,High,5
+AIML0189,Student_0189,B.Tech CSE (AI & ML),7,Programming for Problem Solving,Variables and Data Types,2,7,6,1,85.7,Low,6
+AIML0190,Student_0190,B.Tech CSE (AI & ML),4,Database Management Systems,SQL and Joins,3,11,1,10,9.1,High,12
+AIML0191,Student_0191,B.Tech CSE (AI & ML),2,Database Management Systems,SQL and Joins,2,13,9,4,69.2,Medium,24
+AIML0192,Student_0192,B.Tech CSE (AI & ML),6,Data Structures,Arrays and Linked Lists,1,14,8,6,57.1,Medium,3
+AIML0193,Student_0193,B.Tech CSE (AI & ML),5,Programming for Problem Solving,Variables and Data Types,2,12,12,0,100,Low,20
+AIML0194,Student_0194,B.Tech CSE (AI & ML),8,Natural Language Processing,Text Processing,1,7,0,7,0,High,23
+AIML0195,Student_0195,B.Tech CSE (AI & ML),3,Data Structures,Arrays and Linked Lists,1,6,1,5,16.7,High,2
+AIML0196,Student_0196,B.Tech CSE (AI & ML),8,Artificial Intelligence,Search Algorithms,3,14,10,4,71.4,Low,25
+AIML0197,Student_0197,B.Tech CSE (AI & ML),6,Object Oriented Programming,Inheritance and Polymorphism,3,11,9,2,81.8,Low,18
+AIML0198,Student_0198,B.Tech CSE (AI & ML),8,Object Oriented Programming,Inheritance and Polymorphism,3,11,2,9,18.2,High,16
+AIML0199,Student_0199,B.Tech CSE (AI & ML),5,Machine Learning,Regression and Classification,1,8,3,5,37.5,High,2
+AIML0200,Student_0200,B.Tech CSE (AI & ML),6,Object Oriented Programming,Inheritance and Polymorphism,2,12,3,9,25,High,12
+AIML0201,Student_0201,B.Tech CSE (AI & ML),7,Machine Learning,Regression and Classification,1,14,14,0,100,Low,10
+AIML0202,Student_0202,B.Tech CSE (AI & ML),2,Operating Systems,Processes and Threads,2,5,2,3,40,High,6
+AIML0203,Student_0203,B.Tech CSE (AI & ML),4,Data Structures,Stacks and Queues,2,8,8,0,100,Low,24
+AIML0204,Student_0204,B.Tech CSE (AI & ML),8,Programming for Problem Solving,Variables and Data Types,3,8,3,5,37.5,High,18
+AIML0205,Student_0205,B.Tech CSE (AI & ML),4,Object Oriented Programming,Inheritance and Polymorphism,2,14,2,12,14.3,High,2
+AIML0206,Student_0206,B.Tech CSE (AI & ML),2,Programming for Problem Solving,Loops and Conditions,1,13,13,0,100,Low,5
+AIML0207,Student_0207,B.Tech CSE (AI & ML),6,Programming for Problem Solving,Variables and Data Types,3,13,0,13,0,High,7
+AIML0208,Student_0208,B.Tech CSE (AI & ML),8,Data Structures,Stacks and Queues,3,7,6,1,85.7,Low,8
+AIML0209,Student_0209,B.Tech CSE (AI & ML),2,Machine Learning,Regression and Classification,1,12,5,7,41.7,High,21
+AIML0210,Student_0210,B.Tech CSE (AI & ML),5,Operating Systems,Processes and Threads,2,6,6,0,100,Low,2
+AIML0211,Student_0211,B.Tech CSE (AI & ML),7,Computer Networks,TCP/IP Model,2,11,1,10,9.1,High,4
+AIML0212,Student_0212,B.Tech CSE (AI & ML),7,Data Structures,Arrays and Linked Lists,3,8,6,2,75,Low,16
+AIML0213,Student_0213,B.Tech CSE (AI & ML),6,Deep Learning,Neural Networks,2,8,5,3,62.5,Medium,12
+AIML0214,Student_0214,B.Tech CSE (AI & ML),3,Mathematics for AI,Linear Algebra,3,14,13,1,92.9,Low,20
+AIML0215,Student_0215,B.Tech CSE (AI & ML),6,Natural Language Processing,Text Processing,1,11,2,9,18.2,High,11
+AIML0216,Student_0216,B.Tech CSE (AI & ML),6,Database Management Systems,SQL and Joins,1,12,2,10,16.7,High,11
+AIML0217,Student_0217,B.Tech CSE (AI & ML),8,Programming for Problem Solving,Loops and Conditions,2,5,1,4,20,High,19
+AIML0218,Student_0218,B.Tech CSE (AI & ML),6,Data Structures,Stacks and Queues,2,7,7,0,100,Low,8
+AIML0219,Student_0219,B.Tech CSE (AI & ML),7,Deep Learning,Neural Networks,2,10,0,10,0,High,12
+AIML0220,Student_0220,B.Tech CSE (AI & ML),3,Object Oriented Programming,Inheritance and Polymorphism,2,8,5,3,62.5,Medium,3
+AIML0221,Student_0221,B.Tech CSE (AI & ML),3,Artificial Intelligence,Search Algorithms,1,7,4,3,57.1,Medium,6
+AIML0222,Student_0222,B.Tech CSE (AI & ML),4,Mathematics for AI,Linear Algebra,2,5,4,1,80,Low,7
+AIML0223,Student_0223,B.Tech CSE (AI & ML),8,Object Oriented Programming,Classes and Objects,2,13,12,1,92.3,Low,8
+AIML0224,Student_0224,B.Tech CSE (AI & ML),5,Programming for Problem Solving,Loops and Conditions,2,11,6,5,54.5,Medium,3
+AIML0225,Student_0225,B.Tech CSE (AI & ML),8,Object Oriented Programming,Inheritance and Polymorphism,3,6,5,1,83.3,Low,13
+AIML0226,Student_0226,B.Tech CSE (AI & ML),1,Artificial Intelligence,Search Algorithms,3,13,4,9,30.8,High,16
+AIML0227,Student_0227,B.Tech CSE (AI & ML),7,Database Management Systems,SQL and Joins,1,14,14,0,100,Low,2
+AIML0228,Student_0228,B.Tech CSE (AI & ML),3,Database Management Systems,SQL and Joins,2,10,2,8,20,High,20
+AIML0229,Student_0229,B.Tech CSE (AI & ML),3,Machine Learning,Regression and Classification,1,5,2,3,40,High,21
+AIML0230,Student_0230,B.Tech CSE (AI & ML),4,Database Management Systems,SQL and Joins,3,10,10,0,100,Low,25
+AIML0231,Student_0231,B.Tech CSE (AI & ML),1,Natural Language Processing,Text Processing,3,8,3,5,37.5,High,11
+AIML0232,Student_0232,B.Tech CSE (AI & ML),1,Programming for Problem Solving,Variables and Data Types,1,6,1,5,16.7,High,15
+AIML0233,Student_0233,B.Tech CSE (AI & ML),5,Data Structures,Stacks and Queues,2,15,9,6,60,Medium,17
+AIML0234,Student_0234,B.Tech CSE (AI & ML),5,Machine Learning,Regression and Classification,3,8,5,3,62.5,Medium,20
+AIML0235,Student_0235,B.Tech CSE (AI & ML),7,Machine Learning,Regression and Classification,3,11,0,11,0,High,15
+AIML0236,Student_0236,B.Tech CSE (AI & ML),5,Database Management Systems,SQL and Joins,3,7,3,4,42.9,High,13
+AIML0237,Student_0237,B.Tech CSE (AI & ML),5,Data Structures,Arrays and Linked Lists,3,6,3,3,50,Medium,21
+AIML0238,Student_0238,B.Tech CSE (AI & ML),5,Computer Networks,TCP/IP Model,3,6,5,1,83.3,Low,19
+AIML0239,Student_0239,B.Tech CSE (AI & ML),3,Object Oriented Programming,Classes and Objects,3,9,4,5,44.4,High,10
+AIML0240,Student_0240,B.Tech CSE (AI & ML),6,Mathematics for AI,Linear Algebra,1,10,4,6,40,High,15
+AIML0241,Student_0241,B.Tech CSE (AI & ML),7,Data Structures,Arrays and Linked Lists,3,6,5,1,83.3,Low,24
+AIML0242,Student_0242,B.Tech CSE (AI & ML),2,Computer Networks,TCP/IP Model,3,6,2,4,33.3,High,6
+AIML0243,Student_0243,B.Tech CSE (AI & ML),8,Computer Networks,TCP/IP Model,3,14,2,12,14.3,High,3
+AIML0244,Student_0244,B.Tech CSE (AI & ML),2,Operating Systems,Processes and Threads,2,8,6,2,75,Low,13
+AIML0245,Student_0245,B.Tech CSE (AI & ML),1,Database Management Systems,SQL and Joins,3,15,15,0,100,Low,6
+AIML0246,Student_0246,B.Tech CSE (AI & ML),5,Data Structures,Arrays and Linked Lists,2,10,10,0,100,Low,19
+AIML0247,Student_0247,B.Tech CSE (AI & ML),2,Database Management Systems,SQL and Joins,3,9,6,3,66.7,Medium,10
+AIML0248,Student_0248,B.Tech CSE (AI & ML),7,Computer Networks,TCP/IP Model,3,15,12,3,80,Low,4
+AIML0249,Student_0249,B.Tech CSE (AI & ML),3,Database Management Systems,SQL and Joins,3,13,3,10,23.1,High,20
+AIML0250,Student_0250,B.Tech CSE (AI & ML),7,Data Structures,Stacks and Queues,2,5,2,3,40,High,5
+AIML0251,Student_0251,B.Tech CSE (AI & ML),6,Database Management Systems,SQL and Joins,1,10,6,4,60,Medium,14
+AIML0252,Student_0252,B.Tech CSE (AI & ML),2,Database Management Systems,SQL and Joins,1,6,3,3,50,Medium,8
+AIML0253,Student_0253,B.Tech CSE (AI & ML),2,Natural Language Processing,Text Processing,3,5,5,0,100,Low,5
+AIML0254,Student_0254,B.Tech CSE (AI & ML),3,Computer Networks,TCP/IP Model,2,10,2,8,20,High,16
+AIML0255,Student_0255,B.Tech CSE (AI & ML),1,Machine Learning,Regression and Classification,1,8,3,5,37.5,High,9
+AIML0256,Student_0256,B.Tech CSE (AI & ML),3,Artificial Intelligence,Search Algorithms,1,13,10,3,76.9,Low,11
+AIML0257,Student_0257,B.Tech CSE (AI & ML),4,Object Oriented Programming,Inheritance and Polymorphism,1,13,12,1,92.3,Low,23
+AIML0258,Student_0258,B.Tech CSE (AI & ML),3,Operating Systems,Processes and Threads,1,15,6,9,40,High,19
+AIML0259,Student_0259,B.Tech CSE (AI & ML),2,Database Management Systems,SQL and Joins,3,7,3,4,42.9,High,12
+AIML0260,Student_0260,B.Tech CSE (AI & ML),8,Object Oriented Programming,Classes and Objects,3,11,9,2,81.8,Low,5
+AIML0261,Student_0261,B.Tech CSE (AI & ML),4,Object Oriented Programming,Inheritance and Polymorphism,3,12,10,2,83.3,Low,5
+AIML0262,Student_0262,B.Tech CSE (AI & ML),6,Object Oriented Programming,Classes and Objects,1,15,3,12,20,High,5
+AIML0263,Student_0263,B.Tech CSE (AI & ML),1,Data Structures,Arrays and Linked Lists,3,14,14,0,100,Low,4
+AIML0264,Student_0264,B.Tech CSE (AI & ML),8,Artificial Intelligence,Search Algorithms,3,8,0,8,0,High,2
+AIML0265,Student_0265,B.Tech CSE (AI & ML),5,Object Oriented Programming,Inheritance and Polymorphism,3,15,5,10,33.3,High,3
+AIML0266,Student_0266,B.Tech CSE (AI & ML),4,Database Management Systems,SQL and Joins,3,11,11,0,100,Low,15
+AIML0267,Student_0267,B.Tech CSE (AI & ML),6,Database Management Systems,SQL and Joins,2,13,11,2,84.6,Low,25
+AIML0268,Student_0268,B.Tech CSE (AI & ML),7,Computer Networks,TCP/IP Model,2,6,6,0,100,Low,11
+AIML0269,Student_0269,B.Tech CSE (AI & ML),8,Mathematics for AI,Linear Algebra,1,13,9,4,69.2,Medium,25
+AIML0270,Student_0270,B.Tech CSE (AI & ML),4,Database Management Systems,SQL and Joins,1,7,1,6,14.3,High,24
+AIML0271,Student_0271,B.Tech CSE (AI & ML),3,Database Management Systems,SQL and Joins,2,15,10,5,66.7,Medium,24
+AIML0272,Student_0272,B.Tech CSE (AI & ML),3,Mathematics for AI,Linear Algebra,1,9,7,2,77.8,Low,20
+AIML0273,Student_0273,B.Tech CSE (AI & ML),4,Programming for Problem Solving,Loops and Conditions,1,10,4,6,40,High,11
+AIML0274,Student_0274,B.Tech CSE (AI & ML),2,Programming for Problem Solving,Loops and Conditions,1,9,7,2,77.8,Low,3
+AIML0275,Student_0275,B.Tech CSE (AI & ML),5,Artificial Intelligence,Search Algorithms,2,13,0,13,0,High,18
+AIML0276,Student_0276,B.Tech CSE (AI & ML),2,Object Oriented Programming,Inheritance and Polymorphism,2,13,7,6,53.8,Medium,7
+AIML0277,Student_0277,B.Tech CSE (AI & ML),3,Operating Systems,Processes and Threads,2,8,3,5,37.5,High,20
+AIML0278,Student_0278,B.Tech CSE (AI & ML),3,Mathematics for AI,Linear Algebra,1,9,4,5,44.4,High,17
+AIML0279,Student_0279,B.Tech CSE (AI & ML),1,Machine Learning,Regression and Classification,3,7,2,5,28.6,High,18
+AIML0280,Student_0280,B.Tech CSE (AI & ML),3,Data Structures,Arrays and Linked Lists,2,13,4,9,30.8,High,17
+AIML0281,Student_0281,B.Tech CSE (AI & ML),4,Mathematics for AI,Linear Algebra,3,5,4,1,80,Low,15
+AIML0282,Student_0282,B.Tech CSE (AI & ML),3,Natural Language Processing,Text Processing,3,7,5,2,71.4,Low,16
+AIML0283,Student_0283,B.Tech CSE (AI & ML),2,Machine Learning,Regression and Classification,1,11,9,2,81.8,Low,18
+AIML0284,Student_0284,B.Tech CSE (AI & ML),8,Data Structures,Arrays and Linked Lists,1,5,3,2,60,Medium,6
+AIML0285,Student_0285,B.Tech CSE (AI & ML),2,Machine Learning,Regression and Classification,1,7,6,1,85.7,Low,25
+AIML0286,Student_0286,B.Tech CSE (AI & ML),5,Computer Networks,TCP/IP Model,1,8,4,4,50,Medium,25
+AIML0287,Student_0287,B.Tech CSE (AI & ML),1,Database Management Systems,SQL and Joins,3,15,12,3,80,Low,14
+AIML0288,Student_0288,B.Tech CSE (AI & ML),6,Deep Learning,Neural Networks,1,11,3,8,27.3,High,10
+AIML0289,Student_0289,B.Tech CSE (AI & ML),1,Computer Networks,TCP/IP Model,2,8,8,0,100,Low,2
+AIML0290,Student_0290,B.Tech CSE (AI & ML),1,Machine Learning,Regression and Classification,3,11,1,10,9.1,High,6
+AIML0291,Student_0291,B.Tech CSE (AI & ML),1,Artificial Intelligence,Search Algorithms,2,8,4,4,50,Medium,2
+AIML0292,Student_0292,B.Tech CSE (AI & ML),4,Data Structures,Stacks and Queues,3,15,15,0,100,Low,6
+AIML0293,Student_0293,B.Tech CSE (AI & ML),1,Computer Networks,TCP/IP Model,2,12,11,1,91.7,Low,7
+AIML0294,Student_0294,B.Tech CSE (AI & ML),8,Object Oriented Programming,Inheritance and Polymorphism,1,15,10,5,66.7,Medium,17
+AIML0295,Student_0295,B.Tech CSE (AI & ML),3,Deep Learning,Neural Networks,2,6,6,0,100,Low,2
+AIML0296,Student_0296,B.Tech CSE (AI & ML),1,Artificial Intelligence,Search Algorithms,1,7,7,0,100,Low,5
+AIML0297,Student_0297,B.Tech CSE (AI & ML),1,Mathematics for AI,Linear Algebra,1,11,2,9,18.2,High,5
+AIML0298,Student_0298,B.Tech CSE (AI & ML),3,Machine Learning,Regression and Classification,2,14,6,8,42.9,High,9
+AIML0299,Student_0299,B.Tech CSE (AI & ML),7,Data Structures,Arrays and Linked Lists,2,5,3,2,60,Medium,18
+AIML0300,Student_0300,B.Tech CSE (AI & ML),5,Programming for Problem Solving,Loops and Conditions,1,11,8,3,72.7,Low,4
+AIML0301,Student_0301,B.Tech CSE (AI & ML),5,Natural Language Processing,Text Processing,3,7,1,6,14.3,High,24
+AIML0302,Student_0302,B.Tech CSE (AI & ML),6,Machine Learning,Regression and Classification,2,13,12,1,92.3,Low,14
+AIML0303,Student_0303,B.Tech CSE (AI & ML),8,Data Structures,Arrays and Linked Lists,1,5,0,5,0,High,3
+AIML0304,Student_0304,B.Tech CSE (AI & ML),6,Programming for Problem Solving,Loops and Conditions,3,6,2,4,33.3,High,21
+AIML0305,Student_0305,B.Tech CSE (AI & ML),4,Natural Language Processing,Text Processing,2,13,3,10,23.1,High,6
+AIML0306,Student_0306,B.Tech CSE (AI & ML),7,Mathematics for AI,Linear Algebra,1,5,1,4,20,High,25
+AIML0307,Student_0307,B.Tech CSE (AI & ML),7,Artificial Intelligence,Search Algorithms,3,7,7,0,100,Low,11
+AIML0308,Student_0308,B.Tech CSE (AI & ML),5,Deep Learning,Neural Networks,2,8,3,5,37.5,High,2
+AIML0309,Student_0309,B.Tech CSE (AI & ML),2,Machine Learning,Regression and Classification,1,9,8,1,88.9,Low,19
+AIML0310,Student_0310,B.Tech CSE (AI & ML),7,Mathematics for AI,Linear Algebra,3,10,6,4,60,Medium,23
+AIML0311,Student_0311,B.Tech CSE (AI & ML),3,Natural Language Processing,Text Processing,3,8,7,1,87.5,Low,24
+AIML0312,Student_0312,B.Tech CSE (AI & ML),1,Database Management Systems,SQL and Joins,1,10,1,9,10,High,3
+AIML0313,Student_0313,B.Tech CSE (AI & ML),5,Object Oriented Programming,Inheritance and Polymorphism,3,15,11,4,73.3,Low,3
+AIML0314,Student_0314,B.Tech CSE (AI & ML),5,Mathematics for AI,Linear Algebra,2,10,1,9,10,High,12
+AIML0315,Student_0315,B.Tech CSE (AI & ML),8,Deep Learning,Neural Networks,1,15,5,10,33.3,High,4
+AIML0316,Student_0316,B.Tech CSE (AI & ML),4,Mathematics for AI,Linear Algebra,3,6,2,4,33.3,High,22
+AIML0317,Student_0317,B.Tech CSE (AI & ML),6,Deep Learning,Neural Networks,3,11,11,0,100,Low,15
+AIML0318,Student_0318,B.Tech CSE (AI & ML),7,Programming for Problem Solving,Loops and Conditions,2,7,3,4,42.9,High,2
+AIML0319,Student_0319,B.Tech CSE (AI & ML),2,Database Management Systems,SQL and Joins,1,12,12,0,100,Low,13
+AIML0320,Student_0320,B.Tech CSE (AI & ML),5,Database Management Systems,SQL and Joins,1,15,6,9,40,High,3
+AIML0321,Student_0321,B.Tech CSE (AI & ML),6,Object Oriented Programming,Inheritance and Polymorphism,1,9,1,8,11.1,High,3
+AIML0322,Student_0322,B.Tech CSE (AI & ML),1,Operating Systems,Processes and Threads,3,7,5,2,71.4,Low,14
+AIML0323,Student_0323,B.Tech CSE (AI & ML),5,Machine Learning,Regression and Classification,3,9,8,1,88.9,Low,9
+AIML0324,Student_0324,B.Tech CSE (AI & ML),2,Artificial Intelligence,Search Algorithms,2,12,12,0,100,Low,23
+AIML0325,Student_0325,B.Tech CSE (AI & ML),4,Data Structures,Stacks and Queues,3,15,15,0,100,Low,13
+AIML0326,Student_0326,B.Tech CSE (AI & ML),3,Mathematics for AI,Linear Algebra,2,14,11,3,78.6,Low,21
+AIML0327,Student_0327,B.Tech CSE (AI & ML),6,Computer Networks,TCP/IP Model,2,8,6,2,75,Low,10
+AIML0328,Student_0328,B.Tech CSE (AI & ML),8,Operating Systems,Processes and Threads,2,11,2,9,18.2,High,3
+AIML0329,Student_0329,B.Tech CSE (AI & ML),5,Data Structures,Stacks and Queues,2,13,9,4,69.2,Medium,11
+AIML0330,Student_0330,B.Tech CSE (AI & ML),1,Natural Language Processing,Text Processing,2,8,7,1,87.5,Low,8
+AIML0331,Student_0331,B.Tech CSE (AI & ML),1,Object Oriented Programming,Inheritance and Polymorphism,2,11,0,11,0,High,18
+AIML0332,Student_0332,B.Tech CSE (AI & ML),8,Programming for Problem Solving,Variables and Data Types,1,15,7,8,46.7,High,23
+AIML0333,Student_0333,B.Tech CSE (AI & ML),2,Mathematics for AI,Linear Algebra,1,13,11,2,84.6,Low,25
+AIML0334,Student_0334,B.Tech CSE (AI & ML),7,Database Management Systems,SQL and Joins,1,7,5,2,71.4,Low,23
+AIML0335,Student_0335,B.Tech CSE (AI & ML),5,Programming for Problem Solving,Variables and Data Types,2,11,4,7,36.4,High,6
+AIML0336,Student_0336,B.Tech CSE (AI & ML),3,Programming for Problem Solving,Variables and Data Types,2,10,10,0,100,Low,5
+AIML0337,Student_0337,B.Tech CSE (AI & ML),7,Object Oriented Programming,Classes and Objects,3,6,0,6,0,High,24
+AIML0338,Student_0338,B.Tech CSE (AI & ML),1,Machine Learning,Regression and Classification,1,6,6,0,100,Low,8
+AIML0339,Student_0339,B.Tech CSE (AI & ML),2,Machine Learning,Regression and Classification,3,6,6,0,100,Low,15
+AIML0340,Student_0340,B.Tech CSE (AI & ML),4,Data Structures,Stacks and Queues,3,9,1,8,11.1,High,6
+AIML0341,Student_0341,B.Tech CSE (AI & ML),3,Natural Language Processing,Text Processing,3,12,4,8,33.3,High,11
+AIML0342,Student_0342,B.Tech CSE (AI & ML),8,Natural Language Processing,Text Processing,3,10,7,3,70,Low,7
+AIML0343,Student_0343,B.Tech CSE (AI & ML),3,Database Management Systems,SQL and Joins,2,12,5,7,41.7,High,23
+AIML0344,Student_0344,B.Tech CSE (AI & ML),5,Database Management Systems,SQL and Joins,1,9,7,2,77.8,Low,23
+AIML0345,Student_0345,B.Tech CSE (AI & ML),1,Computer Networks,TCP/IP Model,3,12,10,2,83.3,Low,5
+AIML0346,Student_0346,B.Tech CSE (AI & ML),1,Programming for Problem Solving,Variables and Data Types,3,15,4,11,26.7,High,9
+AIML0347,Student_0347,B.Tech CSE (AI & ML),1,Object Oriented Programming,Inheritance and Polymorphism,3,15,9,6,60,Medium,5
+AIML0348,Student_0348,B.Tech CSE (AI & ML),1,Object Oriented Programming,Classes and Objects,2,7,7,0,100,Low,13
+AIML0349,Student_0349,B.Tech CSE (AI & ML),3,Operating Systems,Processes and Threads,2,11,1,10,9.1,High,4
+AIML0350,Student_0350,B.Tech CSE (AI & ML),7,Artificial Intelligence,Search Algorithms,2,13,7,6,53.8,Medium,15
+AIML0351,Student_0351,B.Tech CSE (AI & ML),5,Database Management Systems,SQL and Joins,1,6,1,5,16.7,High,17
+AIML0352,Student_0352,B.Tech CSE (AI & ML),7,Object Oriented Programming,Classes and Objects,2,9,8,1,88.9,Low,11
+AIML0353,Student_0353,B.Tech CSE (AI & ML),1,Artificial Intelligence,Search Algorithms,3,10,8,2,80,Low,15
+AIML0354,Student_0354,B.Tech CSE (AI & ML),6,Data Structures,Arrays and Linked Lists,3,13,7,6,53.8,Medium,8
+AIML0355,Student_0355,B.Tech CSE (AI & ML),6,Artificial Intelligence,Search Algorithms,3,15,8,7,53.3,Medium,12
+AIML0356,Student_0356,B.Tech CSE (AI & ML),7,Artificial Intelligence,Search Algorithms,2,9,8,1,88.9,Low,6
+AIML0357,Student_0357,B.Tech CSE (AI & ML),6,Artificial Intelligence,Search Algorithms,3,12,7,5,58.3,Medium,14
+AIML0358,Student_0358,B.Tech CSE (AI & ML),4,Object Oriented Programming,Inheritance and Polymorphism,1,14,9,5,64.3,Medium,13
+AIML0359,Student_0359,B.Tech CSE (AI & ML),8,Natural Language Processing,Text Processing,3,8,8,0,100,Low,9
+AIML0360,Student_0360,B.Tech CSE (AI & ML),4,Artificial Intelligence,Search Algorithms,2,12,11,1,91.7,Low,24
+AIML0361,Student_0361,B.Tech CSE (AI & ML),1,Deep Learning,Neural Networks,1,15,1,14,6.7,High,25
+AIML0362,Student_0362,B.Tech CSE (AI & ML),1,Object Oriented Programming,Inheritance and Polymorphism,3,11,5,6,45.5,High,13
+AIML0363,Student_0363,B.Tech CSE (AI & ML),5,Object Oriented Programming,Classes and Objects,3,5,0,5,0,High,6
+AIML0364,Student_0364,B.Tech CSE (AI & ML),3,Operating Systems,Processes and Threads,3,9,6,3,66.7,Medium,16
+AIML0365,Student_0365,B.Tech CSE (AI & ML),8,Data Structures,Arrays and Linked Lists,3,14,9,5,64.3,Medium,9
+AIML0366,Student_0366,B.Tech CSE (AI & ML),1,Mathematics for AI,Linear Algebra,3,11,5,6,45.5,High,10
+AIML0367,Student_0367,B.Tech CSE (AI & ML),1,Programming for Problem Solving,Variables and Data Types,2,15,6,9,40,High,22
+AIML0368,Student_0368,B.Tech CSE (AI & ML),3,Machine Learning,Regression and Classification,1,12,3,9,25,High,20
+AIML0369,Student_0369,B.Tech CSE (AI & ML),8,Artificial Intelligence,Search Algorithms,3,8,2,6,25,High,3
+AIML0370,Student_0370,B.Tech CSE (AI & ML),7,Data Structures,Stacks and Queues,2,6,2,4,33.3,High,12
+AIML0371,Student_0371,B.Tech CSE (AI & ML),5,Data Structures,Arrays and Linked Lists,1,6,5,1,83.3,Low,9
+AIML0372,Student_0372,B.Tech CSE (AI & ML),6,Mathematics for AI,Linear Algebra,1,11,8,3,72.7,Low,22
+AIML0373,Student_0373,B.Tech CSE (AI & ML),5,Computer Networks,TCP/IP Model,1,5,5,0,100,Low,25
+AIML0374,Student_0374,B.Tech CSE (AI & ML),7,Programming for Problem Solving,Variables and Data Types,3,10,0,10,0,High,4
+AIML0375,Student_0375,B.Tech CSE (AI & ML),5,Object Oriented Programming,Classes and Objects,2,14,3,11,21.4,High,23
+AIML0376,Student_0376,B.Tech CSE (AI & ML),7,Machine Learning,Regression and Classification,2,13,1,12,7.7,High,3
+AIML0377,Student_0377,B.Tech CSE (AI & ML),2,Programming for Problem Solving,Loops and Conditions,1,12,11,1,91.7,Low,8
+AIML0378,Student_0378,B.Tech CSE (AI & ML),5,Deep Learning,Neural Networks,2,8,5,3,62.5,Medium,17
+AIML0379,Student_0379,B.Tech CSE (AI & ML),1,Data Structures,Arrays and Linked Lists,2,15,14,1,93.3,Low,6
+AIML0380,Student_0380,B.Tech CSE (AI & ML),7,Database Management Systems,SQL and Joins,1,8,7,1,87.5,Low,15
+AIML0381,Student_0381,B.Tech CSE (AI & ML),7,Object Oriented Programming,Inheritance and Polymorphism,1,10,9,1,90,Low,17
+AIML0382,Student_0382,B.Tech CSE (AI & ML),1,Machine Learning,Regression and Classification,1,8,6,2,75,Low,13
+AIML0383,Student_0383,B.Tech CSE (AI & ML),5,Object Oriented Programming,Inheritance and Polymorphism,2,14,12,2,85.7,Low,3
+AIML0384,Student_0384,B.Tech CSE (AI & ML),4,Data Structures,Arrays and Linked Lists,2,9,4,5,44.4,High,15
+AIML0385,Student_0385,B.Tech CSE (AI & ML),8,Object Oriented Programming,Inheritance and Polymorphism,2,11,1,10,9.1,High,10
+AIML0386,Student_0386,B.Tech CSE (AI & ML),5,Database Management Systems,SQL and Joins,3,9,2,7,22.2,High,23
+AIML0387,Student_0387,B.Tech CSE (AI & ML),4,Data Structures,Arrays and Linked Lists,3,12,9,3,75,Low,21
+AIML0388,Student_0388,B.Tech CSE (AI & ML),8,Programming for Problem Solving,Loops and Conditions,2,10,0,10,0,High,8
+AIML0389,Student_0389,B.Tech CSE (AI & ML),7,Programming for Problem Solving,Variables and Data Types,3,6,1,5,16.7,High,9
+AIML0390,Student_0390,B.Tech CSE (AI & ML),5,Object Oriented Programming,Classes and Objects,2,14,1,13,7.1,High,14
+AIML0391,Student_0391,B.Tech CSE (AI & ML),7,Artificial Intelligence,Search Algorithms,1,5,1,4,20,High,3
+AIML0392,Student_0392,B.Tech CSE (AI & ML),8,Database Management Systems,SQL and Joins,1,15,12,3,80,Low,9
+AIML0393,Student_0393,B.Tech CSE (AI & ML),8,Data Structures,Arrays and Linked Lists,3,6,1,5,16.7,High,13
+AIML0394,Student_0394,B.Tech CSE (AI & ML),4,Database Management Systems,SQL and Joins,3,6,3,3,50,Medium,7
+AIML0395,Student_0395,B.Tech CSE (AI & ML),6,Deep Learning,Neural Networks,2,9,0,9,0,High,23
+AIML0396,Student_0396,B.Tech CSE (AI & ML),2,Operating Systems,Processes and Threads,2,13,3,10,23.1,High,13
+AIML0397,Student_0397,B.Tech CSE (AI & ML),8,Artificial Intelligence,Search Algorithms,3,10,8,2,80,Low,4
+AIML0398,Student_0398,B.Tech CSE (AI & ML),8,Natural Language Processing,Text Processing,1,10,4,6,40,High,11
+AIML0399,Student_0399,B.Tech CSE (AI & ML),5,Artificial Intelligence,Search Algorithms,2,7,7,0,100,Low,9
+AIML0400,Student_0400,B.Tech CSE (AI & ML),1,Programming for Problem Solving,Loops and Conditions,1,15,0,15,0,High,6
+AIML0401,Student_0401,B.Tech CSE (AI & ML),6,Machine Learning,Regression and Classification,1,5,0,5,0,High,9
+AIML0402,Student_0402,B.Tech CSE (AI & ML),8,Artificial Intelligence,Search Algorithms,3,14,7,7,50,Medium,24
+AIML0403,Student_0403,B.Tech CSE (AI & ML),1,Data Structures,Stacks and Queues,1,7,5,2,71.4,Low,11
+AIML0404,Student_0404,B.Tech CSE (AI & ML),7,Deep Learning,Neural Networks,2,15,5,10,33.3,High,3
+AIML0405,Student_0405,B.Tech CSE (AI & ML),8,Object Oriented Programming,Inheritance and Polymorphism,2,12,9,3,75,Low,25
+AIML0406,Student_0406,B.Tech CSE (AI & ML),7,Database Management Systems,SQL and Joins,3,12,8,4,66.7,Medium,22
+AIML0407,Student_0407,B.Tech CSE (AI & ML),1,Natural Language Processing,Text Processing,2,8,8,0,100,Low,19
+AIML0408,Student_0408,B.Tech CSE (AI & ML),4,Computer Networks,TCP/IP Model,3,6,4,2,66.7,Medium,25
+AIML0409,Student_0409,B.Tech CSE (AI & ML),5,Data Structures,Arrays and Linked Lists,3,11,0,11,0,High,24
+AIML0410,Student_0410,B.Tech CSE (AI & ML),8,Artificial Intelligence,Search Algorithms,3,8,3,5,37.5,High,23
+AIML0411,Student_0411,B.Tech CSE (AI & ML),3,Data Structures,Stacks and Queues,3,9,8,1,88.9,Low,5
+AIML0412,Student_0412,B.Tech CSE (AI & ML),2,Programming for Problem Solving,Variables and Data Types,1,15,4,11,26.7,High,2
+AIML0413,Student_0413,B.Tech CSE (AI & ML),5,Machine Learning,Regression and Classification,2,14,0,14,0,High,18
+AIML0414,Student_0414,B.Tech CSE (AI & ML),1,Mathematics for AI,Linear Algebra,3,13,0,13,0,High,4
+AIML0415,Student_0415,B.Tech CSE (AI & ML),1,Operating Systems,Processes and Threads,1,10,4,6,40,High,14
+AIML0416,Student_0416,B.Tech CSE (AI & ML),6,Programming for Problem Solving,Loops and Conditions,3,13,12,1,92.3,Low,16
+AIML0417,Student_0417,B.Tech CSE (AI & ML),2,Mathematics for AI,Linear Algebra,1,5,3,2,60,Medium,23
+AIML0418,Student_0418,B.Tech CSE (AI & ML),5,Artificial Intelligence,Search Algorithms,2,6,6,0,100,Low,3
+AIML0419,Student_0419,B.Tech CSE (AI & ML),2,Deep Learning,Neural Networks,2,15,12,3,80,Low,11
+AIML0420,Student_0420,B.Tech CSE (AI & ML),6,Object Oriented Programming,Inheritance and Polymorphism,1,11,8,3,72.7,Low,24
+AIML0421,Student_0421,B.Tech CSE (AI & ML),3,Database Management Systems,SQL and Joins,3,13,12,1,92.3,Low,3
+AIML0422,Student_0422,B.Tech CSE (AI & ML),8,Object Oriented Programming,Classes and Objects,2,12,9,3,75,Low,2
+AIML0423,Student_0423,B.Tech CSE (AI & ML),2,Database Management Systems,SQL and Joins,2,13,1,12,7.7,High,13
+AIML0424,Student_0424,B.Tech CSE (AI & ML),5,Database Management Systems,SQL and Joins,2,10,6,4,60,Medium,25
+AIML0425,Student_0425,B.Tech CSE (AI & ML),4,Database Management Systems,SQL and Joins,2,12,8,4,66.7,Medium,19
+AIML0426,Student_0426,B.Tech CSE (AI & ML),4,Database Management Systems,SQL and Joins,3,10,6,4,60,Medium,10
+AIML0427,Student_0427,B.Tech CSE (AI & ML),3,Programming for Problem Solving,Loops and Conditions,1,10,9,1,90,Low,7
+AIML0428,Student_0428,B.Tech CSE (AI & ML),4,Natural Language Processing,Text Processing,2,6,3,3,50,Medium,9
+AIML0429,Student_0429,B.Tech CSE (AI & ML),7,Machine Learning,Regression and Classification,1,14,6,8,42.9,High,10
+AIML0430,Student_0430,B.Tech CSE (AI & ML),8,Deep Learning,Neural Networks,3,11,2,9,18.2,High,10
+AIML0431,Student_0431,B.Tech CSE (AI & ML),4,Data Structures,Arrays and Linked Lists,3,11,7,4,63.6,Medium,17
+AIML0432,Student_0432,B.Tech CSE (AI & ML),2,Machine Learning,Regression and Classification,1,15,12,3,80,Low,25
+AIML0433,Student_0433,B.Tech CSE (AI & ML),7,Artificial Intelligence,Search Algorithms,1,12,3,9,25,High,17
+AIML0434,Student_0434,B.Tech CSE (AI & ML),3,Object Oriented Programming,Inheritance and Polymorphism,3,14,10,4,71.4,Low,18
+AIML0435,Student_0435,B.Tech CSE (AI & ML),5,Data Structures,Stacks and Queues,1,7,3,4,42.9,High,18
+AIML0436,Student_0436,B.Tech CSE (AI & ML),1,Operating Systems,Processes and Threads,3,7,5,2,71.4,Low,20
+AIML0437,Student_0437,B.Tech CSE (AI & ML),6,Programming for Problem Solving,Loops and Conditions,1,13,4,9,30.8,High,9
+AIML0438,Student_0438,B.Tech CSE (AI & ML),1,Programming for Problem Solving,Variables and Data Types,1,12,7,5,58.3,Medium,17
+AIML0439,Student_0439,B.Tech CSE (AI & ML),5,Artificial Intelligence,Search Algorithms,1,11,1,10,9.1,High,12
+AIML0440,Student_0440,B.Tech CSE (AI & ML),6,Database Management Systems,SQL and Joins,1,7,6,1,85.7,Low,13
+AIML0441,Student_0441,B.Tech CSE (AI & ML),3,Programming for Problem Solving,Loops and Conditions,1,13,5,8,38.5,High,4
+AIML0442,Student_0442,B.Tech CSE (AI & ML),5,Programming for Problem Solving,Loops and Conditions,1,10,7,3,70,Low,24
+AIML0443,Student_0443,B.Tech CSE (AI & ML),1,Mathematics for AI,Linear Algebra,1,14,0,14,0,High,20
+AIML0444,Student_0444,B.Tech CSE (AI & ML),6,Object Oriented Programming,Inheritance and Polymorphism,2,7,4,3,57.1,Medium,11
+AIML0445,Student_0445,B.Tech CSE (AI & ML),4,Object Oriented Programming,Inheritance and Polymorphism,1,8,3,5,37.5,High,14
+AIML0446,Student_0446,B.Tech CSE (AI & ML),6,Mathematics for AI,Linear Algebra,1,12,0,12,0,High,18
+AIML0447,Student_0447,B.Tech CSE (AI & ML),6,Natural Language Processing,Text Processing,1,9,1,8,11.1,High,10
+AIML0448,Student_0448,B.Tech CSE (AI & ML),4,Computer Networks,TCP/IP Model,2,11,0,11,0,High,15
+AIML0449,Student_0449,B.Tech CSE (AI & ML),4,Computer Networks,TCP/IP Model,3,5,0,5,0,High,7
+AIML0450,Student_0450,B.Tech CSE (AI & ML),1,Programming for Problem Solving,Loops and Conditions,3,9,2,7,22.2,High,17
+AIML0451,Student_0451,B.Tech CSE (AI & ML),3,Artificial Intelligence,Search Algorithms,1,14,9,5,64.3,Medium,4
+AIML0452,Student_0452,B.Tech CSE (AI & ML),2,Object Oriented Programming,Classes and Objects,1,11,7,4,63.6,Medium,23
+AIML0453,Student_0453,B.Tech CSE (AI & ML),3,Object Oriented Programming,Classes and Objects,2,6,1,5,16.7,High,13
+AIML0454,Student_0454,B.Tech CSE (AI & ML),3,Programming for Problem Solving,Loops and Conditions,3,6,1,5,16.7,High,8
+AIML0455,Student_0455,B.Tech CSE (AI & ML),8,Object Oriented Programming,Classes and Objects,2,12,4,8,33.3,High,10
+AIML0456,Student_0456,B.Tech CSE (AI & ML),2,Machine Learning,Regression and Classification,1,13,9,4,69.2,Medium,15
+AIML0457,Student_0457,B.Tech CSE (AI & ML),3,Object Oriented Programming,Inheritance and Polymorphism,2,9,2,7,22.2,High,21
+AIML0458,Student_0458,B.Tech CSE (AI & ML),2,Object Oriented Programming,Inheritance and Polymorphism,3,13,13,0,100,Low,9
+AIML0459,Student_0459,B.Tech CSE (AI & ML),8,Programming for Problem Solving,Loops and Conditions,1,14,0,14,0,High,16
+AIML0460,Student_0460,B.Tech CSE (AI & ML),8,Data Structures,Stacks and Queues,3,14,10,4,71.4,Low,19
+AIML0461,Student_0461,B.Tech CSE (AI & ML),2,Natural Language Processing,Text Processing,2,12,2,10,16.7,High,10
+AIML0462,Student_0462,B.Tech CSE (AI & ML),8,Machine Learning,Regression and Classification,3,11,0,11,0,High,9
+AIML0463,Student_0463,B.Tech CSE (AI & ML),1,Data Structures,Stacks and Queues,1,9,8,1,88.9,Low,18
+AIML0464,Student_0464,B.Tech CSE (AI & ML),7,Object Oriented Programming,Inheritance and Polymorphism,1,9,9,0,100,Low,7
+AIML0465,Student_0465,B.Tech CSE (AI & ML),6,Data Structures,Stacks and Queues,1,12,5,7,41.7,High,13
+AIML0466,Student_0466,B.Tech CSE (AI & ML),4,Object Oriented Programming,Inheritance and Polymorphism,3,7,1,6,14.3,High,19
+AIML0467,Student_0467,B.Tech CSE (AI & ML),1,Machine Learning,Regression and Classification,1,7,4,3,57.1,Medium,13
+AIML0468,Student_0468,B.Tech CSE (AI & ML),7,Mathematics for AI,Linear Algebra,2,7,1,6,14.3,High,21
+AIML0469,Student_0469,B.Tech CSE (AI & ML),7,Programming for Problem Solving,Loops and Conditions,1,15,12,3,80,Low,17
+AIML0470,Student_0470,B.Tech CSE (AI & ML),7,Operating Systems,Processes and Threads,3,7,7,0,100,Low,19
+AIML0471,Student_0471,B.Tech CSE (AI & ML),6,Data Structures,Arrays and Linked Lists,2,13,6,7,46.2,High,21
+AIML0472,Student_0472,B.Tech CSE (AI & ML),6,Operating Systems,Processes and Threads,1,8,5,3,62.5,Medium,14
+AIML0473,Student_0473,B.Tech CSE (AI & ML),3,Mathematics for AI,Linear Algebra,3,8,1,7,12.5,High,5
+AIML0474,Student_0474,B.Tech CSE (AI & ML),3,Object Oriented Programming,Inheritance and Polymorphism,3,10,8,2,80,Low,12
+AIML0475,Student_0475,B.Tech CSE (AI & ML),6,Database Management Systems,SQL and Joins,2,14,6,8,42.9,High,18
+AIML0476,Student_0476,B.Tech CSE (AI & ML),2,Computer Networks,TCP/IP Model,1,15,6,9,40,High,14
+AIML0477,Student_0477,B.Tech CSE (AI & ML),4,Operating Systems,Processes and Threads,1,6,0,6,0,High,24
+AIML0478,Student_0478,B.Tech CSE (AI & ML),7,Artificial Intelligence,Search Algorithms,3,5,4,1,80,Low,22
+AIML0479,Student_0479,B.Tech CSE (AI & ML),7,Mathematics for AI,Linear Algebra,2,10,7,3,70,Low,12
+AIML0480,Student_0480,B.Tech CSE (AI & ML),5,Computer Networks,TCP/IP Model,3,8,3,5,37.5,High,6
+AIML0481,Student_0481,B.Tech CSE (AI & ML),3,Database Management Systems,SQL and Joins,1,8,1,7,12.5,High,25
+AIML0482,Student_0482,B.Tech CSE (AI & ML),2,Object Oriented Programming,Inheritance and Polymorphism,3,8,3,5,37.5,High,24
+AIML0483,Student_0483,B.Tech CSE (AI & ML),8,Object Oriented Programming,Inheritance and Polymorphism,3,6,0,6,0,High,22
+AIML0484,Student_0484,B.Tech CSE (AI & ML),4,Computer Networks,TCP/IP Model,3,12,9,3,75,Low,6
+AIML0485,Student_0485,B.Tech CSE (AI & ML),1,Database Management Systems,SQL and Joins,2,6,5,1,83.3,Low,10
+AIML0486,Student_0486,B.Tech CSE (AI & ML),8,Natural Language Processing,Text Processing,2,9,1,8,11.1,High,14
+AIML0487,Student_0487,B.Tech CSE (AI & ML),6,Computer Networks,TCP/IP Model,2,15,0,15,0,High,5
+AIML0488,Student_0488,B.Tech CSE (AI & ML),2,Deep Learning,Neural Networks,3,11,10,1,90.9,Low,2
+AIML0489,Student_0489,B.Tech CSE (AI & ML),3,Natural Language Processing,Text Processing,3,15,14,1,93.3,Low,6
+AIML0490,Student_0490,B.Tech CSE (AI & ML),6,Artificial Intelligence,Search Algorithms,1,6,5,1,83.3,Low,13
+AIML0491,Student_0491,B.Tech CSE (AI & ML),6,Database Management Systems,SQL and Joins,3,5,0,5,0,High,8
+AIML0492,Student_0492,B.Tech CSE (AI & ML),4,Database Management Systems,SQL and Joins,3,13,9,4,69.2,Medium,14
+AIML0493,Student_0493,B.Tech CSE (AI & ML),6,Programming for Problem Solving,Variables and Data Types,1,10,2,8,20,High,25
+AIML0494,Student_0494,B.Tech CSE (AI & ML),1,Computer Networks,TCP/IP Model,2,13,6,7,46.2,High,13
+AIML0495,Student_0495,B.Tech CSE (AI & ML),1,Object Oriented Programming,Inheritance and Polymorphism,2,7,1,6,14.3,High,6
+AIML0496,Student_0496,B.Tech CSE (AI & ML),8,Computer Networks,TCP/IP Model,2,7,3,4,42.9,High,19
+AIML0497,Student_0497,B.Tech CSE (AI & ML),6,Mathematics for AI,Linear Algebra,1,14,0,14,0,High,9
+AIML0498,Student_0498,B.Tech CSE (AI & ML),4,Deep Learning,Neural Networks,1,9,5,4,55.6,Medium,9
+AIML0499,Student_0499,B.Tech CSE (AI & ML),7,Data Structures,Arrays and Linked Lists,2,9,0,9,0,High,3
+AIML0500,Student_0500,B.Tech CSE (AI & ML),4,Natural Language Processing,Text Processing,2,8,3,5,37.5,High,18
+AIML0501,Student_0501,B.Tech CSE (AI & ML),6,Operating Systems,Processes and Threads,3,12,4,8,33.3,High,4
+AIML0502,Student_0502,B.Tech CSE (AI & ML),3,Programming for Problem Solving,Loops and Conditions,3,6,2,4,33.3,High,8
+AIML0503,Student_0503,B.Tech CSE (AI & ML),8,Deep Learning,Neural Networks,1,13,13,0,100,Low,18
+AIML0504,Student_0504,B.Tech CSE (AI & ML),3,Deep Learning,Neural Networks,1,5,0,5,0,High,21
+AIML0505,Student_0505,B.Tech CSE (AI & ML),5,Programming for Problem Solving,Loops and Conditions,2,15,5,10,33.3,High,10
+AIML0506,Student_0506,B.Tech CSE (AI & ML),6,Deep Learning,Neural Networks,2,8,8,0,100,Low,22
+AIML0507,Student_0507,B.Tech CSE (AI & ML),2,Data Structures,Stacks and Queues,3,8,7,1,87.5,Low,2
+AIML0508,Student_0508,B.Tech CSE (AI & ML),7,Programming for Problem Solving,Variables and Data Types,3,6,4,2,66.7,Medium,16
+AIML0509,Student_0509,B.Tech CSE (AI & ML),1,Computer Networks,TCP/IP Model,2,15,15,0,100,Low,10
+AIML0510,Student_0510,B.Tech CSE (AI & ML),6,Programming for Problem Solving,Loops and Conditions,2,13,7,6,53.8,Medium,3
+AIML0511,Student_0511,B.Tech CSE (AI & ML),6,Deep Learning,Neural Networks,1,9,2,7,22.2,High,18
+AIML0512,Student_0512,B.Tech CSE (AI & ML),2,Operating Systems,Processes and Threads,3,9,0,9,0,High,25
+AIML0513,Student_0513,B.Tech CSE (AI & ML),6,Operating Systems,Processes and Threads,2,10,1,9,10,High,14
+AIML0514,Student_0514,B.Tech CSE (AI & ML),2,Data Structures,Stacks and Queues,2,5,5,0,100,Low,3
+AIML0515,Student_0515,B.Tech CSE (AI & ML),2,Mathematics for AI,Linear Algebra,2,7,5,2,71.4,Low,11
+AIML0516,Student_0516,B.Tech CSE (AI & ML),3,Operating Systems,Processes and Threads,2,8,3,5,37.5,High,21
+AIML0517,Student_0517,B.Tech CSE (AI & ML),1,Object Oriented Programming,Inheritance and Polymorphism,2,5,1,4,20,High,21
+AIML0518,Student_0518,B.Tech CSE (AI & ML),4,Data Structures,Arrays and Linked Lists,3,10,5,5,50,Medium,8
+AIML0519,Student_0519,B.Tech CSE (AI & ML),2,Computer Networks,TCP/IP Model,3,10,9,1,90,Low,22
+AIML0520,Student_0520,B.Tech CSE (AI & ML),3,Database Management Systems,SQL and Joins,3,14,9,5,64.3,Medium,2
+AIML0521,Student_0521,B.Tech CSE (AI & ML),3,Programming for Problem Solving,Loops and Conditions,3,14,11,3,78.6,Low,17
+AIML0522,Student_0522,B.Tech CSE (AI & ML),7,Data Structures,Stacks and Queues,2,14,14,0,100,Low,22
+AIML0523,Student_0523,B.Tech CSE (AI & ML),7,Artificial Intelligence,Search Algorithms,1,10,8,2,80,Low,13
+AIML0524,Student_0524,B.Tech CSE (AI & ML),4,Natural Language Processing,Text Processing,2,7,4,3,57.1,Medium,10
+AIML0525,Student_0525,B.Tech CSE (AI & ML),7,Computer Networks,TCP/IP Model,1,13,10,3,76.9,Low,5
+AIML0526,Student_0526,B.Tech CSE (AI & ML),4,Operating Systems,Processes and Threads,3,6,4,2,66.7,Medium,13
+AIML0527,Student_0527,B.Tech CSE (AI & ML),8,Operating Systems,Processes and Threads,1,15,10,5,66.7,Medium,25
+AIML0528,Student_0528,B.Tech CSE (AI & ML),6,Data Structures,Stacks and Queues,3,13,0,13,0,High,8
+AIML0529,Student_0529,B.Tech CSE (AI & ML),1,Data Structures,Arrays and Linked Lists,2,9,0,9,0,High,21
+AIML0530,Student_0530,B.Tech CSE (AI & ML),1,Object Oriented Programming,Inheritance and Polymorphism,2,8,2,6,25,High,9
+AIML0531,Student_0531,B.Tech CSE (AI & ML),6,Database Management Systems,SQL and Joins,1,8,5,3,62.5,Medium,2
+AIML0532,Student_0532,B.Tech CSE (AI & ML),8,Data Structures,Stacks and Queues,1,7,0,7,0,High,22
+AIML0533,Student_0533,B.Tech CSE (AI & ML),5,Programming for Problem Solving,Variables and Data Types,2,11,4,7,36.4,High,7
+AIML0534,Student_0534,B.Tech CSE (AI & ML),7,Programming for Problem Solving,Loops and Conditions,2,14,10,4,71.4,Low,14
+AIML0535,Student_0535,B.Tech CSE (AI & ML),2,Artificial Intelligence,Search Algorithms,2,6,4,2,66.7,Medium,11
+AIML0536,Student_0536,B.Tech CSE (AI & ML),1,Object Oriented Programming,Inheritance and Polymorphism,3,8,5,3,62.5,Medium,11
+AIML0537,Student_0537,B.Tech CSE (AI & ML),3,Natural Language Processing,Text Processing,2,9,1,8,11.1,High,11
+AIML0538,Student_0538,B.Tech CSE (AI & ML),4,Data Structures,Stacks and Queues,1,8,6,2,75,Low,16
+AIML0539,Student_0539,B.Tech CSE (AI & ML),2,Machine Learning,Regression and Classification,1,10,7,3,70,Low,21
+AIML0540,Student_0540,B.Tech CSE (AI & ML),4,Artificial Intelligence,Search Algorithms,1,10,5,5,50,Medium,19
+AIML0541,Student_0541,B.Tech CSE (AI & ML),7,Object Oriented Programming,Inheritance and Polymorphism,3,13,6,7,46.2,High,21
+AIML0542,Student_0542,B.Tech CSE (AI & ML),6,Data Structures,Stacks and Queues,3,12,9,3,75,Low,5
+AIML0543,Student_0543,B.Tech CSE (AI & ML),3,Mathematics for AI,Linear Algebra,2,12,4,8,33.3,High,8
+AIML0544,Student_0544,B.Tech CSE (AI & ML),4,Computer Networks,TCP/IP Model,3,6,2,4,33.3,High,2
+AIML0545,Student_0545,B.Tech CSE (AI & ML),6,Object Oriented Programming,Inheritance and Polymorphism,3,12,6,6,50,Medium,20
+AIML0546,Student_0546,B.Tech CSE (AI & ML),6,Object Oriented Programming,Classes and Objects,1,6,0,6,0,High,22
+AIML0547,Student_0547,B.Tech CSE (AI & ML),2,Computer Networks,TCP/IP Model,3,5,4,1,80,Low,8
+AIML0548,Student_0548,B.Tech CSE (AI & ML),2,Operating Systems,Processes and Threads,1,10,3,7,30,High,14
+AIML0549,Student_0549,B.Tech CSE (AI & ML),6,Natural Language Processing,Text Processing,3,8,2,6,25,High,14
+AIML0550,Student_0550,B.Tech CSE (AI & ML),2,Natural Language Processing,Text Processing,2,12,10,2,83.3,Low,18
+AIML0551,Student_0551,B.Tech CSE (AI & ML),6,Object Oriented Programming,Inheritance and Polymorphism,2,13,5,8,38.5,High,3
+AIML0552,Student_0552,B.Tech CSE (AI & ML),5,Programming for Problem Solving,Loops and Conditions,3,15,10,5,66.7,Medium,8
+AIML0553,Student_0553,B.Tech CSE (AI & ML),5,Object Oriented Programming,Inheritance and Polymorphism,1,9,6,3,66.7,Medium,14
+AIML0554,Student_0554,B.Tech CSE (AI & ML),3,Object Oriented Programming,Inheritance and Polymorphism,2,7,1,6,14.3,High,10
+AIML0555,Student_0555,B.Tech CSE (AI & ML),4,Object Oriented Programming,Inheritance and Polymorphism,2,13,9,4,69.2,Medium,2
+AIML0556,Student_0556,B.Tech CSE (AI & ML),2,Object Oriented Programming,Inheritance and Polymorphism,3,9,2,7,22.2,High,2
+AIML0557,Student_0557,B.Tech CSE (AI & ML),3,Natural Language Processing,Text Processing,1,15,10,5,66.7,Medium,14
+AIML0558,Student_0558,B.Tech CSE (AI & ML),1,Mathematics for AI,Linear Algebra,3,8,3,5,37.5,High,23
+AIML0559,Student_0559,B.Tech CSE (AI & ML),2,Data Structures,Stacks and Queues,1,15,13,2,86.7,Low,12
+AIML0560,Student_0560,B.Tech CSE (AI & ML),2,Mathematics for AI,Linear Algebra,3,9,7,2,77.8,Low,17
+AIML0561,Student_0561,B.Tech CSE (AI & ML),7,Data Structures,Stacks and Queues,3,13,5,8,38.5,High,18
+AIML0562,Student_0562,B.Tech CSE (AI & ML),2,Programming for Problem Solving,Loops and Conditions,1,5,4,1,80,Low,14
+AIML0563,Student_0563,B.Tech CSE (AI & ML),4,Natural Language Processing,Text Processing,3,12,3,9,25,High,12
+AIML0564,Student_0564,B.Tech CSE (AI & ML),1,Operating Systems,Processes and Threads,3,14,0,14,0,High,8
+AIML0565,Student_0565,B.Tech CSE (AI & ML),8,Artificial Intelligence,Search Algorithms,3,8,7,1,87.5,Low,7
+AIML0566,Student_0566,B.Tech CSE (AI & ML),4,Operating Systems,Processes and Threads,1,5,1,4,20,High,17
+AIML0567,Student_0567,B.Tech CSE (AI & ML),7,Data Structures,Arrays and Linked Lists,3,6,4,2,66.7,Medium,6
+AIML0568,Student_0568,B.Tech CSE (AI & ML),2,Machine Learning,Regression and Classification,2,12,10,2,83.3,Low,23
+AIML0569,Student_0569,B.Tech CSE (AI & ML),6,Computer Networks,TCP/IP Model,1,7,0,7,0,High,22
+AIML0570,Student_0570,B.Tech CSE (AI & ML),1,Mathematics for AI,Linear Algebra,2,7,1,6,14.3,High,16
+AIML0571,Student_0571,B.Tech CSE (AI & ML),4,Object Oriented Programming,Classes and Objects,1,10,6,4,60,Medium,20
+AIML0572,Student_0572,B.Tech CSE (AI & ML),4,Machine Learning,Regression and Classification,2,10,1,9,10,High,13
+AIML0573,Student_0573,B.Tech CSE (AI & ML),4,Programming for Problem Solving,Loops and Conditions,3,10,0,10,0,High,5
+AIML0574,Student_0574,B.Tech CSE (AI & ML),3,Programming for Problem Solving,Loops and Conditions,3,8,8,0,100,Low,7
+AIML0575,Student_0575,B.Tech CSE (AI & ML),1,Programming for Problem Solving,Variables and Data Types,2,13,1,12,7.7,High,6
+AIML0576,Student_0576,B.Tech CSE (AI & ML),3,Computer Networks,TCP/IP Model,1,10,7,3,70,Low,7
+AIML0577,Student_0577,B.Tech CSE (AI & ML),5,Machine Learning,Regression and Classification,3,9,8,1,88.9,Low,18
+AIML0578,Student_0578,B.Tech CSE (AI & ML),7,Mathematics for AI,Linear Algebra,3,15,7,8,46.7,High,12
+AIML0579,Student_0579,B.Tech CSE (AI & ML),4,Mathematics for AI,Linear Algebra,2,9,6,3,66.7,Medium,7
+AIML0580,Student_0580,B.Tech CSE (AI & ML),1,Computer Networks,TCP/IP Model,3,15,5,10,33.3,High,6
+AIML0581,Student_0581,B.Tech CSE (AI & ML),5,Mathematics for AI,Linear Algebra,1,12,12,0,100,Low,8
+AIML0582,Student_0582,B.Tech CSE (AI & ML),4,Data Structures,Stacks and Queues,3,15,13,2,86.7,Low,16
+AIML0583,Student_0583,B.Tech CSE (AI & ML),8,Object Oriented Programming,Classes and Objects,3,6,6,0,100,Low,4
+AIML0584,Student_0584,B.Tech CSE (AI & ML),8,Operating Systems,Processes and Threads,2,9,6,3,66.7,Medium,24
+AIML0585,Student_0585,B.Tech CSE (AI & ML),7,Data Structures,Arrays and Linked Lists,3,14,13,1,92.9,Low,7
+AIML0586,Student_0586,B.Tech CSE (AI & ML),4,Data Structures,Arrays and Linked Lists,1,5,4,1,80,Low,3
+AIML0587,Student_0587,B.Tech CSE (AI & ML),1,Data Structures,Stacks and Queues,1,15,1,14,6.7,High,9
+AIML0588,Student_0588,B.Tech CSE (AI & ML),1,Data Structures,Arrays and Linked Lists,3,7,4,3,57.1,Medium,13
+AIML0589,Student_0589,B.Tech CSE (AI & ML),8,Object Oriented Programming,Inheritance and Polymorphism,2,5,1,4,20,High,18
+AIML0590,Student_0590,B.Tech CSE (AI & ML),7,Data Structures,Arrays and Linked Lists,2,9,3,6,33.3,High,21
+AIML0591,Student_0591,B.Tech CSE (AI & ML),7,Deep Learning,Neural Networks,3,8,1,7,12.5,High,24
+AIML0592,Student_0592,B.Tech CSE (AI & ML),3,Programming for Problem Solving,Loops and Conditions,2,11,1,10,9.1,High,23
+AIML0593,Student_0593,B.Tech CSE (AI & ML),3,Machine Learning,Regression and Classification,3,15,13,2,86.7,Low,4
+AIML0594,Student_0594,B.Tech CSE (AI & ML),6,Data Structures,Arrays and Linked Lists,3,14,0,14,0,High,7
+AIML0595,Student_0595,B.Tech CSE (AI & ML),3,Mathematics for AI,Linear Algebra,1,11,8,3,72.7,Low,24
+AIML0596,Student_0596,B.Tech CSE (AI & ML),2,Programming for Problem Solving,Loops and Conditions,2,8,0,8,0,High,3
+AIML0597,Student_0597,B.Tech CSE (AI & ML),8,Data Structures,Stacks and Queues,1,8,2,6,25,High,7
+AIML0598,Student_0598,B.Tech CSE (AI & ML),8,Machine Learning,Regression and Classification,1,10,5,5,50,Medium,2
+AIML0599,Student_0599,B.Tech CSE (AI & ML),7,Deep Learning,Neural Networks,2,8,2,6,25,High,4
+AIML0600,Student_0600,B.Tech CSE (AI & ML),7,Deep Learning,Neural Networks,1,15,0,15,0,High,5
+AIML0601,Student_0601,B.Tech CSE (AI & ML),5,Machine Learning,Regression and Classification,1,11,5,6,45.5,High,18
+AIML0602,Student_0602,B.Tech CSE (AI & ML),4,Object Oriented Programming,Classes and Objects,1,8,5,3,62.5,Medium,7
+AIML0603,Student_0603,B.Tech CSE (AI & ML),2,Natural Language Processing,Text Processing,1,8,3,5,37.5,High,23
+AIML0604,Student_0604,B.Tech CSE (AI & ML),3,Computer Networks,TCP/IP Model,2,14,12,2,85.7,Low,18
+AIML0605,Student_0605,B.Tech CSE (AI & ML),3,Machine Learning,Regression and Classification,1,10,0,10,0,High,10
+AIML0606,Student_0606,B.Tech CSE (AI & ML),3,Computer Networks,TCP/IP Model,1,15,2,13,13.3,High,15
+AIML0607,Student_0607,B.Tech CSE (AI & ML),3,Artificial Intelligence,Search Algorithms,1,15,8,7,53.3,Medium,21
+AIML0608,Student_0608,B.Tech CSE (AI & ML),6,Programming for Problem Solving,Variables and Data Types,3,6,0,6,0,High,21
+AIML0609,Student_0609,B.Tech CSE (AI & ML),8,Data Structures,Stacks and Queues,2,14,0,14,0,High,19
+AIML0610,Student_0610,B.Tech CSE (AI & ML),3,Programming for Problem Solving,Loops and Conditions,3,15,6,9,40,High,14
+AIML0611,Student_0611,B.Tech CSE (AI & ML),1,Programming for Problem Solving,Loops and Conditions,2,7,2,5,28.6,High,12
+AIML0612,Student_0612,B.Tech CSE (AI & ML),7,Mathematics for AI,Linear Algebra,3,12,1,11,8.3,High,2
+AIML0613,Student_0613,B.Tech CSE (AI & ML),2,Machine Learning,Regression and Classification,2,15,6,9,40,High,9
+AIML0614,Student_0614,B.Tech CSE (AI & ML),8,Data Structures,Arrays and Linked Lists,3,14,9,5,64.3,Medium,19
+AIML0615,Student_0615,B.Tech CSE (AI & ML),4,Artificial Intelligence,Search Algorithms,3,8,1,7,12.5,High,22
+AIML0616,Student_0616,B.Tech CSE (AI & ML),7,Machine Learning,Regression and Classification,2,8,1,7,12.5,High,20
+AIML0617,Student_0617,B.Tech CSE (AI & ML),8,Data Structures,Arrays and Linked Lists,1,10,8,2,80,Low,11
+AIML0618,Student_0618,B.Tech CSE (AI & ML),6,Data Structures,Stacks and Queues,3,13,10,3,76.9,Low,9
+AIML0619,Student_0619,B.Tech CSE (AI & ML),5,Programming for Problem Solving,Variables and Data Types,2,10,0,10,0,High,14
+AIML0620,Student_0620,B.Tech CSE (AI & ML),8,Artificial Intelligence,Search Algorithms,1,6,2,4,33.3,High,25
+AIML0621,Student_0621,B.Tech CSE (AI & ML),8,Programming for Problem Solving,Variables and Data Types,2,5,1,4,20,High,14
+AIML0622,Student_0622,B.Tech CSE (AI & ML),7,Programming for Problem Solving,Loops and Conditions,1,6,6,0,100,Low,12
+AIML0623,Student_0623,B.Tech CSE (AI & ML),7,Operating Systems,Processes and Threads,2,12,0,12,0,High,14
+AIML0624,Student_0624,B.Tech CSE (AI & ML),7,Object Oriented Programming,Inheritance and Polymorphism,3,5,5,0,100,Low,18
+AIML0625,Student_0625,B.Tech CSE (AI & ML),3,Database Management Systems,SQL and Joins,2,15,1,14,6.7,High,20
+AIML0626,Student_0626,B.Tech CSE (AI & ML),3,Object Oriented Programming,Classes and Objects,1,14,4,10,28.6,High,11
+AIML0627,Student_0627,B.Tech CSE (AI & ML),1,Artificial Intelligence,Search Algorithms,2,8,4,4,50,Medium,7
+AIML0628,Student_0628,B.Tech CSE (AI & ML),1,Database Management Systems,SQL and Joins,2,8,3,5,37.5,High,20
+AIML0629,Student_0629,B.Tech CSE (AI & ML),5,Computer Networks,TCP/IP Model,2,9,8,1,88.9,Low,8
+AIML0630,Student_0630,B.Tech CSE (AI & ML),7,Mathematics for AI,Linear Algebra,2,8,1,7,12.5,High,13
+AIML0631,Student_0631,B.Tech CSE (AI & ML),4,Mathematics for AI,Linear Algebra,3,11,9,2,81.8,Low,15
+AIML0632,Student_0632,B.Tech CSE (AI & ML),3,Database Management Systems,SQL and Joins,1,14,14,0,100,Low,14
+AIML0633,Student_0633,B.Tech CSE (AI & ML),1,Programming for Problem Solving,Loops and Conditions,1,12,8,4,66.7,Medium,25
+AIML0634,Student_0634,B.Tech CSE (AI & ML),2,Data Structures,Arrays and Linked Lists,2,10,7,3,70,Low,20
+AIML0635,Student_0635,B.Tech CSE (AI & ML),6,Object Oriented Programming,Inheritance and Polymorphism,2,13,0,13,0,High,23
+AIML0636,Student_0636,B.Tech CSE (AI & ML),5,Database Management Systems,SQL and Joins,1,5,5,0,100,Low,19
+AIML0637,Student_0637,B.Tech CSE (AI & ML),6,Computer Networks,TCP/IP Model,1,15,11,4,73.3,Low,16
+AIML0638,Student_0638,B.Tech CSE (AI & ML),5,Data Structures,Arrays and Linked Lists,1,9,4,5,44.4,High,15
+AIML0639,Student_0639,B.Tech CSE (AI & ML),7,Object Oriented Programming,Classes and Objects,1,14,14,0,100,Low,19
+AIML0640,Student_0640,B.Tech CSE (AI & ML),1,Natural Language Processing,Text Processing,1,15,13,2,86.7,Low,20
+AIML0641,Student_0641,B.Tech CSE (AI & ML),7,Object Oriented Programming,Classes and Objects,3,10,5,5,50,Medium,9
+AIML0642,Student_0642,B.Tech CSE (AI & ML),7,Artificial Intelligence,Search Algorithms,1,10,6,4,60,Medium,2
+AIML0643,Student_0643,B.Tech CSE (AI & ML),4,Mathematics for AI,Linear Algebra,3,8,2,6,25,High,22
+AIML0644,Student_0644,B.Tech CSE (AI & ML),7,Machine Learning,Regression and Classification,1,7,7,0,100,Low,7
+AIML0645,Student_0645,B.Tech CSE (AI & ML),5,Programming for Problem Solving,Loops and Conditions,1,8,6,2,75,Low,17
+AIML0646,Student_0646,B.Tech CSE (AI & ML),8,Computer Networks,TCP/IP Model,2,14,4,10,28.6,High,8
+AIML0647,Student_0647,B.Tech CSE (AI & ML),6,Object Oriented Programming,Classes and Objects,2,13,9,4,69.2,Medium,11
+AIML0648,Student_0648,B.Tech CSE (AI & ML),8,Operating Systems,Processes and Threads,1,13,3,10,23.1,High,13
+AIML0649,Student_0649,B.Tech CSE (AI & ML),2,Object Oriented Programming,Classes and Objects,3,15,2,13,13.3,High,5
+AIML0650,Student_0650,B.Tech CSE (AI & ML),3,Natural Language Processing,Text Processing,3,13,12,1,92.3,Low,16
+AIML0651,Student_0651,B.Tech CSE (AI & ML),2,Object Oriented Programming,Inheritance and Polymorphism,1,10,0,10,0,High,20
+AIML0652,Student_0652,B.Tech CSE (AI & ML),2,Data Structures,Stacks and Queues,1,13,9,4,69.2,Medium,8
+AIML0653,Student_0653,B.Tech CSE (AI & ML),8,Programming for Problem Solving,Loops and Conditions,3,13,5,8,38.5,High,22
+AIML0654,Student_0654,B.Tech CSE (AI & ML),3,Machine Learning,Regression and Classification,2,10,4,6,40,High,12
+AIML0655,Student_0655,B.Tech CSE (AI & ML),4,Deep Learning,Neural Networks,1,6,2,4,33.3,High,7
+AIML0656,Student_0656,B.Tech CSE (AI & ML),4,Operating Systems,Processes and Threads,3,6,5,1,83.3,Low,3
+AIML0657,Student_0657,B.Tech CSE (AI & ML),6,Artificial Intelligence,Search Algorithms,3,10,9,1,90,Low,17
+AIML0658,Student_0658,B.Tech CSE (AI & ML),8,Programming for Problem Solving,Loops and Conditions,2,15,6,9,40,High,17
+AIML0659,Student_0659,B.Tech CSE (AI & ML),4,Data Structures,Arrays and Linked Lists,2,14,11,3,78.6,Low,21
+AIML0660,Student_0660,B.Tech CSE (AI & ML),5,Data Structures,Arrays and Linked Lists,2,8,1,7,12.5,High,25
+AIML0661,Student_0661,B.Tech CSE (AI & ML),5,Deep Learning,Neural Networks,2,11,9,2,81.8,Low,20
+AIML0662,Student_0662,B.Tech CSE (AI & ML),7,Object Oriented Programming,Inheritance and Polymorphism,3,8,1,7,12.5,High,2
+AIML0663,Student_0663,B.Tech CSE (AI & ML),2,Artificial Intelligence,Search Algorithms,1,7,7,0,100,Low,8
+AIML0664,Student_0664,B.Tech CSE (AI & ML),1,Natural Language Processing,Text Processing,2,15,10,5,66.7,Medium,9
+AIML0665,Student_0665,B.Tech CSE (AI & ML),6,Machine Learning,Regression and Classification,1,11,10,1,90.9,Low,20
+AIML0666,Student_0666,B.Tech CSE (AI & ML),2,Data Structures,Stacks and Queues,2,9,2,7,22.2,High,22
+AIML0667,Student_0667,B.Tech CSE (AI & ML),1,Database Management Systems,SQL and Joins,2,6,5,1,83.3,Low,7
+AIML0668,Student_0668,B.Tech CSE (AI & ML),8,Deep Learning,Neural Networks,2,10,4,6,40,High,19
+AIML0669,Student_0669,B.Tech CSE (AI & ML),5,Database Management Systems,SQL and Joins,2,11,5,6,45.5,High,18
+AIML0670,Student_0670,B.Tech CSE (AI & ML),3,Database Management Systems,SQL and Joins,1,11,8,3,72.7,Low,4
+AIML0671,Student_0671,B.Tech CSE (AI & ML),7,Computer Networks,TCP/IP Model,2,7,2,5,28.6,High,17
+AIML0672,Student_0672,B.Tech CSE (AI & ML),1,Data Structures,Arrays and Linked Lists,2,13,8,5,61.5,Medium,23
+AIML0673,Student_0673,B.Tech CSE (AI & ML),8,Database Management Systems,SQL and Joins,1,9,0,9,0,High,16
+AIML0674,Student_0674,B.Tech CSE (AI & ML),7,Object Oriented Programming,Inheritance and Polymorphism,1,11,1,10,9.1,High,17
+AIML0675,Student_0675,B.Tech CSE (AI & ML),2,Data Structures,Stacks and Queues,3,12,1,11,8.3,High,16
+AIML0676,Student_0676,B.Tech CSE (AI & ML),1,Artificial Intelligence,Search Algorithms,3,8,6,2,75,Low,5
+AIML0677,Student_0677,B.Tech CSE (AI & ML),3,Mathematics for AI,Linear Algebra,1,10,6,4,60,Medium,20
+AIML0678,Student_0678,B.Tech CSE (AI & ML),1,Database Management Systems,SQL and Joins,3,6,2,4,33.3,High,25
+AIML0679,Student_0679,B.Tech CSE (AI & ML),5,Object Oriented Programming,Inheritance and Polymorphism,3,8,5,3,62.5,Medium,7
+AIML0680,Student_0680,B.Tech CSE (AI & ML),4,Object Oriented Programming,Inheritance and Polymorphism,2,7,7,0,100,Low,20
+AIML0681,Student_0681,B.Tech CSE (AI & ML),7,Computer Networks,TCP/IP Model,1,5,5,0,100,Low,25
+AIML0682,Student_0682,B.Tech CSE (AI & ML),3,Deep Learning,Neural Networks,1,11,5,6,45.5,High,7
+AIML0683,Student_0683,B.Tech CSE (AI & ML),3,Programming for Problem Solving,Loops and Conditions,1,7,7,0,100,Low,22
+AIML0684,Student_0684,B.Tech CSE (AI & ML),7,Computer Networks,TCP/IP Model,1,5,1,4,20,High,18
+AIML0685,Student_0685,B.Tech CSE (AI & ML),1,Computer Networks,TCP/IP Model,3,5,0,5,0,High,19
+AIML0686,Student_0686,B.Tech CSE (AI & ML),3,Programming for Problem Solving,Loops and Conditions,3,12,2,10,16.7,High,22
+AIML0687,Student_0687,B.Tech CSE (AI & ML),4,Object Oriented Programming,Classes and Objects,2,7,0,7,0,High,4
+AIML0688,Student_0688,B.Tech CSE (AI & ML),1,Mathematics for AI,Linear Algebra,1,12,2,10,16.7,High,6
+AIML0689,Student_0689,B.Tech CSE (AI & ML),5,Data Structures,Arrays and Linked Lists,3,13,3,10,23.1,High,17
+AIML0690,Student_0690,B.Tech CSE (AI & ML),5,Object Oriented Programming,Inheritance and Polymorphism,2,13,0,13,0,High,6
+AIML0691,Student_0691,B.Tech CSE (AI & ML),1,Data Structures,Arrays and Linked Lists,1,12,12,0,100,Low,8
+AIML0692,Student_0692,B.Tech CSE (AI & ML),1,Database Management Systems,SQL and Joins,2,9,6,3,66.7,Medium,4
+AIML0693,Student_0693,B.Tech CSE (AI & ML),6,Artificial Intelligence,Search Algorithms,3,12,11,1,91.7,Low,10
+AIML0694,Student_0694,B.Tech CSE (AI & ML),2,Artificial Intelligence,Search Algorithms,2,9,2,7,22.2,High,14
+AIML0695,Student_0695,B.Tech CSE (AI & ML),8,Data Structures,Stacks and Queues,1,11,2,9,18.2,High,2
+AIML0696,Student_0696,B.Tech CSE (AI & ML),8,Object Oriented Programming,Classes and Objects,2,14,3,11,21.4,High,10
+AIML0697,Student_0697,B.Tech CSE (AI & ML),7,Programming for Problem Solving,Loops and Conditions,1,12,11,1,91.7,Low,17
+AIML0698,Student_0698,B.Tech CSE (AI & ML),5,Database Management Systems,SQL and Joins,3,8,6,2,75,Low,23
+AIML0699,Student_0699,B.Tech CSE (AI & ML),4,Artificial Intelligence,Search Algorithms,1,6,4,2,66.7,Medium,2
+AIML0700,Student_0700,B.Tech CSE (AI & ML),7,Data Structures,Arrays and Linked Lists,3,14,10,4,71.4,Low,3
+AIML0701,Student_0701,B.Tech CSE (AI & ML),6,Object Oriented Programming,Inheritance and Polymorphism,1,13,10,3,76.9,Low,5
+AIML0702,Student_0702,B.Tech CSE (AI & ML),6,Database Management Systems,SQL and Joins,1,10,3,7,30,High,10
+AIML0703,Student_0703,B.Tech CSE (AI & ML),8,Programming for Problem Solving,Loops and Conditions,1,10,8,2,80,Low,17
+AIML0704,Student_0704,B.Tech CSE (AI & ML),1,Programming for Problem Solving,Variables and Data Types,2,10,9,1,90,Low,4
+AIML0705,Student_0705,B.Tech CSE (AI & ML),6,Operating Systems,Processes and Threads,1,14,7,7,50,Medium,22
+AIML0706,Student_0706,B.Tech CSE (AI & ML),5,Data Structures,Stacks and Queues,1,11,4,7,36.4,High,14
+AIML0707,Student_0707,B.Tech CSE (AI & ML),3,Data Structures,Stacks and Queues,1,13,3,10,23.1,High,13
+AIML0708,Student_0708,B.Tech CSE (AI & ML),6,Programming for Problem Solving,Variables and Data Types,2,10,9,1,90,Low,7
+AIML0709,Student_0709,B.Tech CSE (AI & ML),1,Deep Learning,Neural Networks,2,5,1,4,20,High,6
+AIML0710,Student_0710,B.Tech CSE (AI & ML),6,Data Structures,Arrays and Linked Lists,2,14,8,6,57.1,Medium,19
+AIML0711,Student_0711,B.Tech CSE (AI & ML),1,Machine Learning,Regression and Classification,3,9,8,1,88.9,Low,13
+AIML0712,Student_0712,B.Tech CSE (AI & ML),5,Data Structures,Arrays and Linked Lists,1,14,10,4,71.4,Low,17
+AIML0713,Student_0713,B.Tech CSE (AI & ML),2,Artificial Intelligence,Search Algorithms,3,9,1,8,11.1,High,17
+AIML0714,Student_0714,B.Tech CSE (AI & ML),3,Data Structures,Stacks and Queues,3,10,1,9,10,High,8
+AIML0715,Student_0715,B.Tech CSE (AI & ML),3,Natural Language Processing,Text Processing,1,12,0,12,0,High,15
+AIML0716,Student_0716,B.Tech CSE (AI & ML),7,Natural Language Processing,Text Processing,2,7,1,6,14.3,High,10
+AIML0717,Student_0717,B.Tech CSE (AI & ML),8,Mathematics for AI,Linear Algebra,1,10,9,1,90,Low,19
+AIML0718,Student_0718,B.Tech CSE (AI & ML),3,Operating Systems,Processes and Threads,1,13,5,8,38.5,High,22
+AIML0719,Student_0719,B.Tech CSE (AI & ML),8,Operating Systems,Processes and Threads,3,9,5,4,55.6,Medium,23
+AIML0720,Student_0720,B.Tech CSE (AI & ML),7,Object Oriented Programming,Inheritance and Polymorphism,3,12,6,6,50,Medium,15
+AIML0721,Student_0721,B.Tech CSE (AI & ML),1,Database Management Systems,SQL and Joins,1,13,7,6,53.8,Medium,25
+AIML0722,Student_0722,B.Tech CSE (AI & ML),2,Data Structures,Stacks and Queues,1,13,1,12,7.7,High,7
+AIML0723,Student_0723,B.Tech CSE (AI & ML),7,Natural Language Processing,Text Processing,3,11,0,11,0,High,5
+AIML0724,Student_0724,B.Tech CSE (AI & ML),3,Operating Systems,Processes and Threads,2,15,5,10,33.3,High,25
+AIML0725,Student_0725,B.Tech CSE (AI & ML),4,Deep Learning,Neural Networks,1,13,3,10,23.1,High,10
+AIML0726,Student_0726,B.Tech CSE (AI & ML),1,Natural Language Processing,Text Processing,1,6,0,6,0,High,17
+AIML0727,Student_0727,B.Tech CSE (AI & ML),8,Object Oriented Programming,Inheritance and Polymorphism,1,13,8,5,61.5,Medium,10
+AIML0728,Student_0728,B.Tech CSE (AI & ML),3,Programming for Problem Solving,Variables and Data Types,1,15,13,2,86.7,Low,24
+AIML0729,Student_0729,B.Tech CSE (AI & ML),2,Operating Systems,Processes and Threads,2,15,5,10,33.3,High,22
+AIML0730,Student_0730,B.Tech CSE (AI & ML),6,Programming for Problem Solving,Loops and Conditions,3,12,0,12,0,High,22
+AIML0731,Student_0731,B.Tech CSE (AI & ML),5,Computer Networks,TCP/IP Model,3,10,1,9,10,High,10
+AIML0732,Student_0732,B.Tech CSE (AI & ML),8,Data Structures,Stacks and Queues,1,14,8,6,57.1,Medium,5
+AIML0733,Student_0733,B.Tech CSE (AI & ML),3,Mathematics for AI,Linear Algebra,1,13,13,0,100,Low,6
+AIML0734,Student_0734,B.Tech CSE (AI & ML),5,Machine Learning,Regression and Classification,3,7,7,0,100,Low,8
+AIML0735,Student_0735,B.Tech CSE (AI & ML),1,Machine Learning,Regression and Classification,1,7,1,6,14.3,High,9
+AIML0736,Student_0736,B.Tech CSE (AI & ML),1,Programming for Problem Solving,Loops and Conditions,3,13,4,9,30.8,High,13
+AIML0737,Student_0737,B.Tech CSE (AI & ML),1,Mathematics for AI,Linear Algebra,2,11,9,2,81.8,Low,9
+AIML0738,Student_0738,B.Tech CSE (AI & ML),8,Operating Systems,Processes and Threads,2,14,0,14,0,High,22
+AIML0739,Student_0739,B.Tech CSE (AI & ML),7,Natural Language Processing,Text Processing,2,6,1,5,16.7,High,12
+AIML0740,Student_0740,B.Tech CSE (AI & ML),4,Object Oriented Programming,Classes and Objects,1,6,5,1,83.3,Low,24
+AIML0741,Student_0741,B.Tech CSE (AI & ML),4,Programming for Problem Solving,Loops and Conditions,2,14,10,4,71.4,Low,3
+AIML0742,Student_0742,B.Tech CSE (AI & ML),8,Object Oriented Programming,Inheritance and Polymorphism,3,14,13,1,92.9,Low,14
+AIML0743,Student_0743,B.Tech CSE (AI & ML),5,Artificial Intelligence,Search Algorithms,2,7,7,0,100,Low,18
+AIML0744,Student_0744,B.Tech CSE (AI & ML),3,Computer Networks,TCP/IP Model,3,10,9,1,90,Low,7
+AIML0745,Student_0745,B.Tech CSE (AI & ML),1,Object Oriented Programming,Inheritance and Polymorphism,2,8,1,7,12.5,High,8
+AIML0746,Student_0746,B.Tech CSE (AI & ML),1,Natural Language Processing,Text Processing,3,15,5,10,33.3,High,19
+AIML0747,Student_0747,B.Tech CSE (AI & ML),4,Object Oriented Programming,Classes and Objects,1,13,1,12,7.7,High,16
+AIML0748,Student_0748,B.Tech CSE (AI & ML),6,Programming for Problem Solving,Variables and Data Types,2,7,1,6,14.3,High,18
+AIML0749,Student_0749,B.Tech CSE (AI & ML),4,Programming for Problem Solving,Loops and Conditions,2,13,8,5,61.5,Medium,25
+AIML0750,Student_0750,B.Tech CSE (AI & ML),5,Computer Networks,TCP/IP Model,3,14,3,11,21.4,High,18
+AIML0751,Student_0751,B.Tech CSE (AI & ML),8,Database Management Systems,SQL and Joins,1,8,2,6,25,High,17
+AIML0752,Student_0752,B.Tech CSE (AI & ML),3,Mathematics for AI,Linear Algebra,1,14,6,8,42.9,High,25
+AIML0753,Student_0753,B.Tech CSE (AI & ML),5,Database Management Systems,SQL and Joins,2,6,0,6,0,High,4
+AIML0754,Student_0754,B.Tech CSE (AI & ML),7,Deep Learning,Neural Networks,2,7,3,4,42.9,High,3
+AIML0755,Student_0755,B.Tech CSE (AI & ML),2,Mathematics for AI,Linear Algebra,2,9,7,2,77.8,Low,22
+AIML0756,Student_0756,B.Tech CSE (AI & ML),3,Data Structures,Stacks and Queues,2,5,2,3,40,High,22
+AIML0757,Student_0757,B.Tech CSE (AI & ML),6,Deep Learning,Neural Networks,3,12,12,0,100,Low,25
+AIML0758,Student_0758,B.Tech CSE (AI & ML),6,Data Structures,Arrays and Linked Lists,2,5,0,5,0,High,19
+AIML0759,Student_0759,B.Tech CSE (AI & ML),6,Deep Learning,Neural Networks,3,13,5,8,38.5,High,3
+AIML0760,Student_0760,B.Tech CSE (AI & ML),7,Programming for Problem Solving,Variables and Data Types,3,5,3,2,60,Medium,16
+AIML0761,Student_0761,B.Tech CSE (AI & ML),1,Natural Language Processing,Text Processing,1,7,1,6,14.3,High,14
+AIML0762,Student_0762,B.Tech CSE (AI & ML),6,Machine Learning,Regression and Classification,1,5,4,1,80,Low,10
+AIML0763,Student_0763,B.Tech CSE (AI & ML),1,Computer Networks,TCP/IP Model,1,13,11,2,84.6,Low,13
+AIML0764,Student_0764,B.Tech CSE (AI & ML),7,Data Structures,Stacks and Queues,2,6,3,3,50,Medium,15
+AIML0765,Student_0765,B.Tech CSE (AI & ML),8,Computer Networks,TCP/IP Model,1,7,5,2,71.4,Low,18
+AIML0766,Student_0766,B.Tech CSE (AI & ML),7,Object Oriented Programming,Inheritance and Polymorphism,2,8,1,7,12.5,High,11
+AIML0767,Student_0767,B.Tech CSE (AI & ML),3,Natural Language Processing,Text Processing,1,15,1,14,6.7,High,25
+AIML0768,Student_0768,B.Tech CSE (AI & ML),6,Programming for Problem Solving,Variables and Data Types,2,5,5,0,100,Low,8
+AIML0769,Student_0769,B.Tech CSE (AI & ML),6,Programming for Problem Solving,Variables and Data Types,2,9,5,4,55.6,Medium,3
+AIML0770,Student_0770,B.Tech CSE (AI & ML),1,Data Structures,Stacks and Queues,3,7,7,0,100,Low,19
+AIML0771,Student_0771,B.Tech CSE (AI & ML),4,Database Management Systems,SQL and Joins,3,7,0,7,0,High,9
+AIML0772,Student_0772,B.Tech CSE (AI & ML),8,Machine Learning,Regression and Classification,2,7,2,5,28.6,High,14
+AIML0773,Student_0773,B.Tech CSE (AI & ML),6,Operating Systems,Processes and Threads,1,12,7,5,58.3,Medium,21
+AIML0774,Student_0774,B.Tech CSE (AI & ML),1,Programming for Problem Solving,Variables and Data Types,3,7,2,5,28.6,High,13
+AIML0775,Student_0775,B.Tech CSE (AI & ML),1,Machine Learning,Regression and Classification,2,6,6,0,100,Low,24
+AIML0776,Student_0776,B.Tech CSE (AI & ML),4,Deep Learning,Neural Networks,2,11,11,0,100,Low,5
+AIML0777,Student_0777,B.Tech CSE (AI & ML),5,Mathematics for AI,Linear Algebra,2,13,0,13,0,High,6
+AIML0778,Student_0778,B.Tech CSE (AI & ML),8,Operating Systems,Processes and Threads,2,15,12,3,80,Low,24
+AIML0779,Student_0779,B.Tech CSE (AI & ML),5,Natural Language Processing,Text Processing,2,14,6,8,42.9,High,9
+AIML0780,Student_0780,B.Tech CSE (AI & ML),2,Operating Systems,Processes and Threads,2,12,10,2,83.3,Low,16
+AIML0781,Student_0781,B.Tech CSE (AI & ML),1,Computer Networks,TCP/IP Model,2,5,4,1,80,Low,19
+AIML0782,Student_0782,B.Tech CSE (AI & ML),6,Object Oriented Programming,Classes and Objects,1,8,2,6,25,High,20
+AIML0783,Student_0783,B.Tech CSE (AI & ML),5,Object Oriented Programming,Classes and Objects,1,14,14,0,100,Low,22
+AIML0784,Student_0784,B.Tech CSE (AI & ML),8,Machine Learning,Regression and Classification,2,12,11,1,91.7,Low,23
+AIML0785,Student_0785,B.Tech CSE (AI & ML),3,Operating Systems,Processes and Threads,3,5,3,2,60,Medium,11
+AIML0786,Student_0786,B.Tech CSE (AI & ML),2,Machine Learning,Regression and Classification,1,7,6,1,85.7,Low,22
+AIML0787,Student_0787,B.Tech CSE (AI & ML),2,Machine Learning,Regression and Classification,3,5,2,3,40,High,20
+AIML0788,Student_0788,B.Tech CSE (AI & ML),3,Machine Learning,Regression and Classification,2,7,5,2,71.4,Low,25
+AIML0789,Student_0789,B.Tech CSE (AI & ML),4,Artificial Intelligence,Search Algorithms,2,13,2,11,15.4,High,5
+AIML0790,Student_0790,B.Tech CSE (AI & ML),8,Computer Networks,TCP/IP Model,2,7,7,0,100,Low,20
+AIML0791,Student_0791,B.Tech CSE (AI & ML),6,Natural Language Processing,Text Processing,1,5,1,4,20,High,11
+AIML0792,Student_0792,B.Tech CSE (AI & ML),3,Deep Learning,Neural Networks,2,12,5,7,41.7,High,5
+AIML0793,Student_0793,B.Tech CSE (AI & ML),3,Artificial Intelligence,Search Algorithms,2,5,0,5,0,High,22
+AIML0794,Student_0794,B.Tech CSE (AI & ML),6,Machine Learning,Regression and Classification,1,14,10,4,71.4,Low,19
+AIML0795,Student_0795,B.Tech CSE (AI & ML),3,Database Management Systems,SQL and Joins,3,7,6,1,85.7,Low,23
+AIML0796,Student_0796,B.Tech CSE (AI & ML),4,Artificial Intelligence,Search Algorithms,1,15,4,11,26.7,High,20
+AIML0797,Student_0797,B.Tech CSE (AI & ML),8,Object Oriented Programming,Inheritance and Polymorphism,1,15,2,13,13.3,High,9
+AIML0798,Student_0798,B.Tech CSE (AI & ML),4,Natural Language Processing,Text Processing,1,12,6,6,50,Medium,13
+AIML0799,Student_0799,B.Tech CSE (AI & ML),3,Data Structures,Stacks and Queues,2,10,6,4,60,Medium,2
+AIML0800,Student_0800,B.Tech CSE (AI & ML),6,Deep Learning,Neural Networks,3,13,13,0,100,Low,22
+AIML0801,Student_0801,B.Tech CSE (AI & ML),2,Data Structures,Arrays and Linked Lists,3,6,4,2,66.7,Medium,16
+AIML0802,Student_0802,B.Tech CSE (AI & ML),4,Natural Language Processing,Text Processing,3,15,13,2,86.7,Low,6
+AIML0803,Student_0803,B.Tech CSE (AI & ML),8,Deep Learning,Neural Networks,2,11,7,4,63.6,Medium,22
+AIML0804,Student_0804,B.Tech CSE (AI & ML),4,Machine Learning,Regression and Classification,2,14,2,12,14.3,High,8
+AIML0805,Student_0805,B.Tech CSE (AI & ML),7,Object Oriented Programming,Inheritance and Polymorphism,1,14,13,1,92.9,Low,22
+AIML0806,Student_0806,B.Tech CSE (AI & ML),3,Programming for Problem Solving,Loops and Conditions,3,9,0,9,0,High,7
+AIML0807,Student_0807,B.Tech CSE (AI & ML),8,Database Management Systems,SQL and Joins,2,14,4,10,28.6,High,10
+AIML0808,Student_0808,B.Tech CSE (AI & ML),4,Computer Networks,TCP/IP Model,1,14,4,10,28.6,High,12
+AIML0809,Student_0809,B.Tech CSE (AI & ML),2,Object Oriented Programming,Classes and Objects,2,11,7,4,63.6,Medium,8
+AIML0810,Student_0810,B.Tech CSE (AI & ML),3,Programming for Problem Solving,Loops and Conditions,2,7,5,2,71.4,Low,14
+AIML0811,Student_0811,B.Tech CSE (AI & ML),7,Programming for Problem Solving,Variables and Data Types,1,6,0,6,0,High,6
+AIML0812,Student_0812,B.Tech CSE (AI & ML),6,Data Structures,Arrays and Linked Lists,3,9,1,8,11.1,High,5
+AIML0813,Student_0813,B.Tech CSE (AI & ML),5,Natural Language Processing,Text Processing,3,9,8,1,88.9,Low,15
+AIML0814,Student_0814,B.Tech CSE (AI & ML),7,Object Oriented Programming,Classes and Objects,3,14,13,1,92.9,Low,4
+AIML0815,Student_0815,B.Tech CSE (AI & ML),5,Machine Learning,Regression and Classification,2,14,9,5,64.3,Medium,18
+AIML0816,Student_0816,B.Tech CSE (AI & ML),4,Programming for Problem Solving,Loops and Conditions,2,6,1,5,16.7,High,18
+AIML0817,Student_0817,B.Tech CSE (AI & ML),7,Computer Networks,TCP/IP Model,1,13,2,11,15.4,High,7
+AIML0818,Student_0818,B.Tech CSE (AI & ML),5,Deep Learning,Neural Networks,3,14,1,13,7.1,High,18
+AIML0819,Student_0819,B.Tech CSE (AI & ML),4,Operating Systems,Processes and Threads,3,14,8,6,57.1,Medium,24
+AIML0820,Student_0820,B.Tech CSE (AI & ML),7,Deep Learning,Neural Networks,1,14,3,11,21.4,High,11
+AIML0821,Student_0821,B.Tech CSE (AI & ML),2,Computer Networks,TCP/IP Model,2,10,9,1,90,Low,20
+AIML0822,Student_0822,B.Tech CSE (AI & ML),2,Database Management Systems,SQL and Joins,1,14,11,3,78.6,Low,19
+AIML0823,Student_0823,B.Tech CSE (AI & ML),1,Object Oriented Programming,Inheritance and Polymorphism,3,12,9,3,75,Low,24
+AIML0824,Student_0824,B.Tech CSE (AI & ML),3,Artificial Intelligence,Search Algorithms,2,10,5,5,50,Medium,2
+AIML0825,Student_0825,B.Tech CSE (AI & ML),3,Data Structures,Arrays and Linked Lists,3,13,4,9,30.8,High,14
+AIML0826,Student_0826,B.Tech CSE (AI & ML),5,Database Management Systems,SQL and Joins,2,7,2,5,28.6,High,11
+AIML0827,Student_0827,B.Tech CSE (AI & ML),6,Mathematics for AI,Linear Algebra,3,13,1,12,7.7,High,19
+AIML0828,Student_0828,B.Tech CSE (AI & ML),1,Object Oriented Programming,Classes and Objects,1,7,3,4,42.9,High,23
+AIML0829,Student_0829,B.Tech CSE (AI & ML),6,Artificial Intelligence,Search Algorithms,1,15,0,15,0,High,24
+AIML0830,Student_0830,B.Tech CSE (AI & ML),5,Operating Systems,Processes and Threads,3,12,3,9,25,High,12
+AIML0831,Student_0831,B.Tech CSE (AI & ML),4,Artificial Intelligence,Search Algorithms,3,8,2,6,25,High,7
+AIML0832,Student_0832,B.Tech CSE (AI & ML),5,Operating Systems,Processes and Threads,1,9,8,1,88.9,Low,2
+AIML0833,Student_0833,B.Tech CSE (AI & ML),3,Operating Systems,Processes and Threads,2,9,0,9,0,High,17
+AIML0834,Student_0834,B.Tech CSE (AI & ML),5,Data Structures,Arrays and Linked Lists,3,13,9,4,69.2,Medium,17
+AIML0835,Student_0835,B.Tech CSE (AI & ML),3,Programming for Problem Solving,Loops and Conditions,3,11,2,9,18.2,High,11
+AIML0836,Student_0836,B.Tech CSE (AI & ML),8,Machine Learning,Regression and Classification,2,14,3,11,21.4,High,6
+AIML0837,Student_0837,B.Tech CSE (AI & ML),8,Data Structures,Stacks and Queues,1,5,1,4,20,High,22
+AIML0838,Student_0838,B.Tech CSE (AI & ML),7,Mathematics for AI,Linear Algebra,2,11,10,1,90.9,Low,16
+AIML0839,Student_0839,B.Tech CSE (AI & ML),2,Natural Language Processing,Text Processing,1,14,5,9,35.7,High,12
+AIML0840,Student_0840,B.Tech CSE (AI & ML),2,Computer Networks,TCP/IP Model,2,12,12,0,100,Low,19
+AIML0841,Student_0841,B.Tech CSE (AI & ML),6,Programming for Problem Solving,Loops and Conditions,1,7,5,2,71.4,Low,21
+AIML0842,Student_0842,B.Tech CSE (AI & ML),8,Deep Learning,Neural Networks,1,9,3,6,33.3,High,17
+AIML0843,Student_0843,B.Tech CSE (AI & ML),1,Object Oriented Programming,Inheritance and Polymorphism,1,13,8,5,61.5,Medium,4
+AIML0844,Student_0844,B.Tech CSE (AI & ML),8,Natural Language Processing,Text Processing,1,12,4,8,33.3,High,17
+AIML0845,Student_0845,B.Tech CSE (AI & ML),1,Database Management Systems,SQL and Joins,2,15,7,8,46.7,High,23
+AIML0846,Student_0846,B.Tech CSE (AI & ML),6,Object Oriented Programming,Inheritance and Polymorphism,1,14,0,14,0,High,12
+AIML0847,Student_0847,B.Tech CSE (AI & ML),2,Operating Systems,Processes and Threads,3,12,9,3,75,Low,18
+AIML0848,Student_0848,B.Tech CSE (AI & ML),5,Programming for Problem Solving,Variables and Data Types,1,12,12,0,100,Low,8
+AIML0849,Student_0849,B.Tech CSE (AI & ML),2,Machine Learning,Regression and Classification,1,5,1,4,20,High,22
+AIML0850,Student_0850,B.Tech CSE (AI & ML),1,Programming for Problem Solving,Loops and Conditions,1,7,7,0,100,Low,7
+AIML0851,Student_0851,B.Tech CSE (AI & ML),5,Artificial Intelligence,Search Algorithms,3,10,1,9,10,High,23
+AIML0852,Student_0852,B.Tech CSE (AI & ML),8,Deep Learning,Neural Networks,2,14,12,2,85.7,Low,23
+AIML0853,Student_0853,B.Tech CSE (AI & ML),2,Object Oriented Programming,Classes and Objects,1,9,3,6,33.3,High,24
+AIML0854,Student_0854,B.Tech CSE (AI & ML),5,Mathematics for AI,Linear Algebra,1,7,2,5,28.6,High,8
+AIML0855,Student_0855,B.Tech CSE (AI & ML),2,Programming for Problem Solving,Loops and Conditions,1,13,5,8,38.5,High,12
+AIML0856,Student_0856,B.Tech CSE (AI & ML),7,Mathematics for AI,Linear Algebra,1,7,1,6,14.3,High,16
+AIML0857,Student_0857,B.Tech CSE (AI & ML),3,Programming for Problem Solving,Variables and Data Types,2,11,3,8,27.3,High,6
+AIML0858,Student_0858,B.Tech CSE (AI & ML),7,Machine Learning,Regression and Classification,3,14,6,8,42.9,High,19
+AIML0859,Student_0859,B.Tech CSE (AI & ML),5,Machine Learning,Regression and Classification,3,15,3,12,20,High,6
+AIML0860,Student_0860,B.Tech CSE (AI & ML),3,Object Oriented Programming,Classes and Objects,1,11,1,10,9.1,High,14
+AIML0861,Student_0861,B.Tech CSE (AI & ML),5,Operating Systems,Processes and Threads,3,10,8,2,80,Low,24
+AIML0862,Student_0862,B.Tech CSE (AI & ML),4,Operating Systems,Processes and Threads,1,13,6,7,46.2,High,21
+AIML0863,Student_0863,B.Tech CSE (AI & ML),7,Programming for Problem Solving,Loops and Conditions,3,14,2,12,14.3,High,15
+AIML0864,Student_0864,B.Tech CSE (AI & ML),4,Machine Learning,Regression and Classification,3,14,12,2,85.7,Low,4
+AIML0865,Student_0865,B.Tech CSE (AI & ML),6,Programming for Problem Solving,Loops and Conditions,1,7,7,0,100,Low,11
+AIML0866,Student_0866,B.Tech CSE (AI & ML),4,Programming for Problem Solving,Variables and Data Types,2,9,6,3,66.7,Medium,6
+AIML0867,Student_0867,B.Tech CSE (AI & ML),1,Programming for Problem Solving,Variables and Data Types,1,6,4,2,66.7,Medium,18
+AIML0868,Student_0868,B.Tech CSE (AI & ML),4,Artificial Intelligence,Search Algorithms,3,8,4,4,50,Medium,24
+AIML0869,Student_0869,B.Tech CSE (AI & ML),7,Artificial Intelligence,Search Algorithms,3,11,8,3,72.7,Low,20
+AIML0870,Student_0870,B.Tech CSE (AI & ML),1,Machine Learning,Regression and Classification,2,15,5,10,33.3,High,11
+AIML0871,Student_0871,B.Tech CSE (AI & ML),4,Programming for Problem Solving,Variables and Data Types,3,15,15,0,100,Low,24
+AIML0872,Student_0872,B.Tech CSE (AI & ML),1,Database Management Systems,SQL and Joins,1,7,0,7,0,High,23
+AIML0873,Student_0873,B.Tech CSE (AI & ML),5,Mathematics for AI,Linear Algebra,2,9,9,0,100,Low,24
+AIML0874,Student_0874,B.Tech CSE (AI & ML),8,Machine Learning,Regression and Classification,2,7,5,2,71.4,Low,11
+AIML0875,Student_0875,B.Tech CSE (AI & ML),2,Operating Systems,Processes and Threads,3,7,7,0,100,Low,14
+AIML0876,Student_0876,B.Tech CSE (AI & ML),8,Mathematics for AI,Linear Algebra,2,10,7,3,70,Low,3
+AIML0877,Student_0877,B.Tech CSE (AI & ML),2,Machine Learning,Regression and Classification,3,5,3,2,60,Medium,16
+AIML0878,Student_0878,B.Tech CSE (AI & ML),4,Mathematics for AI,Linear Algebra,1,13,3,10,23.1,High,16
+AIML0879,Student_0879,B.Tech CSE (AI & ML),1,Object Oriented Programming,Inheritance and Polymorphism,1,12,7,5,58.3,Medium,7
+AIML0880,Student_0880,B.Tech CSE (AI & ML),3,Object Oriented Programming,Inheritance and Polymorphism,3,15,7,8,46.7,High,24
+AIML0881,Student_0881,B.Tech CSE (AI & ML),2,Object Oriented Programming,Classes and Objects,2,10,1,9,10,High,2
+AIML0882,Student_0882,B.Tech CSE (AI & ML),3,Machine Learning,Regression and Classification,1,7,4,3,57.1,Medium,12
+AIML0883,Student_0883,B.Tech CSE (AI & ML),5,Mathematics for AI,Linear Algebra,3,9,7,2,77.8,Low,13
+AIML0884,Student_0884,B.Tech CSE (AI & ML),3,Computer Networks,TCP/IP Model,2,5,1,4,20,High,25
+AIML0885,Student_0885,B.Tech CSE (AI & ML),6,Programming for Problem Solving,Loops and Conditions,3,5,3,2,60,Medium,13
+AIML0886,Student_0886,B.Tech CSE (AI & ML),3,Machine Learning,Regression and Classification,3,12,0,12,0,High,10
+AIML0887,Student_0887,B.Tech CSE (AI & ML),8,Computer Networks,TCP/IP Model,3,10,7,3,70,Low,9
+AIML0888,Student_0888,B.Tech CSE (AI & ML),1,Database Management Systems,SQL and Joins,2,5,4,1,80,Low,23
+AIML0889,Student_0889,B.Tech CSE (AI & ML),1,Deep Learning,Neural Networks,3,8,8,0,100,Low,16
+AIML0890,Student_0890,B.Tech CSE (AI & ML),5,Artificial Intelligence,Search Algorithms,3,14,6,8,42.9,High,5
+AIML0891,Student_0891,B.Tech CSE (AI & ML),3,Computer Networks,TCP/IP Model,2,9,3,6,33.3,High,2
+AIML0892,Student_0892,B.Tech CSE (AI & ML),4,Computer Networks,TCP/IP Model,2,15,7,8,46.7,High,5
+AIML0893,Student_0893,B.Tech CSE (AI & ML),8,Operating Systems,Processes and Threads,1,14,13,1,92.9,Low,21
+AIML0894,Student_0894,B.Tech CSE (AI & ML),2,Operating Systems,Processes and Threads,2,7,6,1,85.7,Low,14
+AIML0895,Student_0895,B.Tech CSE (AI & ML),8,Operating Systems,Processes and Threads,1,11,1,10,9.1,High,25
+AIML0896,Student_0896,B.Tech CSE (AI & ML),3,Natural Language Processing,Text Processing,3,15,4,11,26.7,High,16
+AIML0897,Student_0897,B.Tech CSE (AI & ML),5,Natural Language Processing,Text Processing,3,6,4,2,66.7,Medium,3
+AIML0898,Student_0898,B.Tech CSE (AI & ML),1,Database Management Systems,SQL and Joins,3,6,5,1,83.3,Low,9
+AIML0899,Student_0899,B.Tech CSE (AI & ML),6,Database Management Systems,SQL and Joins,2,8,3,5,37.5,High,3
+AIML0900,Student_0900,B.Tech CSE (AI & ML),6,Data Structures,Arrays and Linked Lists,3,6,6,0,100,Low,18
+AIML0901,Student_0901,B.Tech CSE (AI & ML),6,Mathematics for AI,Linear Algebra,2,12,11,1,91.7,Low,17
+AIML0902,Student_0902,B.Tech CSE (AI & ML),6,Object Oriented Programming,Inheritance and Polymorphism,1,11,1,10,9.1,High,3
+AIML0903,Student_0903,B.Tech CSE (AI & ML),6,Data Structures,Stacks and Queues,1,7,6,1,85.7,Low,6
+AIML0904,Student_0904,B.Tech CSE (AI & ML),3,Object Oriented Programming,Classes and Objects,3,10,7,3,70,Low,12
+AIML0905,Student_0905,B.Tech CSE (AI & ML),6,Programming for Problem Solving,Loops and Conditions,1,14,4,10,28.6,High,12
+AIML0906,Student_0906,B.Tech CSE (AI & ML),7,Mathematics for AI,Linear Algebra,1,8,0,8,0,High,17
+AIML0907,Student_0907,B.Tech CSE (AI & ML),7,Computer Networks,TCP/IP Model,2,9,1,8,11.1,High,18
+AIML0908,Student_0908,B.Tech CSE (AI & ML),6,Artificial Intelligence,Search Algorithms,3,15,12,3,80,Low,23
+AIML0909,Student_0909,B.Tech CSE (AI & ML),6,Programming for Problem Solving,Variables and Data Types,1,11,3,8,27.3,High,22
+AIML0910,Student_0910,B.Tech CSE (AI & ML),4,Natural Language Processing,Text Processing,3,5,4,1,80,Low,16
+AIML0911,Student_0911,B.Tech CSE (AI & ML),7,Natural Language Processing,Text Processing,1,5,3,2,60,Medium,19
+AIML0912,Student_0912,B.Tech CSE (AI & ML),3,Artificial Intelligence,Search Algorithms,3,15,8,7,53.3,Medium,13
+AIML0913,Student_0913,B.Tech CSE (AI & ML),4,Object Oriented Programming,Classes and Objects,1,15,12,3,80,Low,22
+AIML0914,Student_0914,B.Tech CSE (AI & ML),3,Data Structures,Stacks and Queues,3,9,0,9,0,High,8
+AIML0915,Student_0915,B.Tech CSE (AI & ML),4,Programming for Problem Solving,Variables and Data Types,1,7,1,6,14.3,High,5
+AIML0916,Student_0916,B.Tech CSE (AI & ML),8,Data Structures,Stacks and Queues,3,14,4,10,28.6,High,4
+AIML0917,Student_0917,B.Tech CSE (AI & ML),1,Object Oriented Programming,Inheritance and Polymorphism,2,5,1,4,20,High,24
+AIML0918,Student_0918,B.Tech CSE (AI & ML),6,Natural Language Processing,Text Processing,3,5,1,4,20,High,9
+AIML0919,Student_0919,B.Tech CSE (AI & ML),2,Database Management Systems,SQL and Joins,1,7,4,3,57.1,Medium,18
+AIML0920,Student_0920,B.Tech CSE (AI & ML),7,Data Structures,Arrays and Linked Lists,2,5,2,3,40,High,15
+AIML0921,Student_0921,B.Tech CSE (AI & ML),2,Data Structures,Arrays and Linked Lists,2,7,1,6,14.3,High,17
+AIML0922,Student_0922,B.Tech CSE (AI & ML),3,Object Oriented Programming,Classes and Objects,1,11,4,7,36.4,High,10
+AIML0923,Student_0923,B.Tech CSE (AI & ML),8,Object Oriented Programming,Classes and Objects,1,10,9,1,90,Low,14
+AIML0924,Student_0924,B.Tech CSE (AI & ML),6,Programming for Problem Solving,Loops and Conditions,3,14,5,9,35.7,High,15
+AIML0925,Student_0925,B.Tech CSE (AI & ML),6,Deep Learning,Neural Networks,2,10,10,0,100,Low,13
+AIML0926,Student_0926,B.Tech CSE (AI & ML),2,Natural Language Processing,Text Processing,3,12,7,5,58.3,Medium,9
+AIML0927,Student_0927,B.Tech CSE (AI & ML),4,Programming for Problem Solving,Loops and Conditions,2,14,10,4,71.4,Low,22
+AIML0928,Student_0928,B.Tech CSE (AI & ML),5,Data Structures,Stacks and Queues,3,15,1,14,6.7,High,4
+AIML0929,Student_0929,B.Tech CSE (AI & ML),6,Data Structures,Stacks and Queues,3,13,8,5,61.5,Medium,8
+AIML0930,Student_0930,B.Tech CSE (AI & ML),4,Programming for Problem Solving,Variables and Data Types,3,14,1,13,7.1,High,3
+AIML0931,Student_0931,B.Tech CSE (AI & ML),2,Machine Learning,Regression and Classification,2,5,0,5,0,High,16
+AIML0932,Student_0932,B.Tech CSE (AI & ML),1,Object Oriented Programming,Inheritance and Polymorphism,1,13,1,12,7.7,High,2
+AIML0933,Student_0933,B.Tech CSE (AI & ML),4,Data Structures,Stacks and Queues,1,11,8,3,72.7,Low,12
+AIML0934,Student_0934,B.Tech CSE (AI & ML),8,Operating Systems,Processes and Threads,2,14,2,12,14.3,High,25
+AIML0935,Student_0935,B.Tech CSE (AI & ML),1,Object Oriented Programming,Classes and Objects,1,13,6,7,46.2,High,5
+AIML0936,Student_0936,B.Tech CSE (AI & ML),8,Computer Networks,TCP/IP Model,1,11,1,10,9.1,High,3
+AIML0937,Student_0937,B.Tech CSE (AI & ML),4,Operating Systems,Processes and Threads,2,10,1,9,10,High,11
+AIML0938,Student_0938,B.Tech CSE (AI & ML),3,Object Oriented Programming,Inheritance and Polymorphism,1,7,3,4,42.9,High,7
+AIML0939,Student_0939,B.Tech CSE (AI & ML),5,Programming for Problem Solving,Loops and Conditions,1,6,2,4,33.3,High,12
+AIML0940,Student_0940,B.Tech CSE (AI & ML),6,Mathematics for AI,Linear Algebra,2,12,6,6,50,Medium,24
+AIML0941,Student_0941,B.Tech CSE (AI & ML),8,Artificial Intelligence,Search Algorithms,1,8,0,8,0,High,11
+AIML0942,Student_0942,B.Tech CSE (AI & ML),7,Data Structures,Stacks and Queues,2,12,0,12,0,High,11
+AIML0943,Student_0943,B.Tech CSE (AI & ML),6,Programming for Problem Solving,Variables and Data Types,2,9,5,4,55.6,Medium,4
+AIML0944,Student_0944,B.Tech CSE (AI & ML),1,Data Structures,Arrays and Linked Lists,2,10,2,8,20,High,7
+AIML0945,Student_0945,B.Tech CSE (AI & ML),8,Object Oriented Programming,Inheritance and Polymorphism,1,11,1,10,9.1,High,25
+AIML0946,Student_0946,B.Tech CSE (AI & ML),2,Object Oriented Programming,Inheritance and Polymorphism,2,7,5,2,71.4,Low,14
+AIML0947,Student_0947,B.Tech CSE (AI & ML),4,Artificial Intelligence,Search Algorithms,1,9,2,7,22.2,High,20
+AIML0948,Student_0948,B.Tech CSE (AI & ML),5,Data Structures,Arrays and Linked Lists,2,12,4,8,33.3,High,16
+AIML0949,Student_0949,B.Tech CSE (AI & ML),6,Machine Learning,Regression and Classification,2,11,6,5,54.5,Medium,24
+AIML0950,Student_0950,B.Tech CSE (AI & ML),8,Programming for Problem Solving,Loops and Conditions,2,15,3,12,20,High,22
+AIML0951,Student_0951,B.Tech CSE (AI & ML),4,Programming for Problem Solving,Variables and Data Types,1,6,0,6,0,High,20
+AIML0952,Student_0952,B.Tech CSE (AI & ML),5,Deep Learning,Neural Networks,3,8,2,6,25,High,3
+AIML0953,Student_0953,B.Tech CSE (AI & ML),4,Operating Systems,Processes and Threads,2,7,3,4,42.9,High,3
+AIML0954,Student_0954,B.Tech CSE (AI & ML),2,Deep Learning,Neural Networks,3,9,9,0,100,Low,22
+AIML0955,Student_0955,B.Tech CSE (AI & ML),4,Machine Learning,Regression and Classification,3,8,6,2,75,Low,21
+AIML0956,Student_0956,B.Tech CSE (AI & ML),1,Object Oriented Programming,Inheritance and Polymorphism,1,11,11,0,100,Low,7
+AIML0957,Student_0957,B.Tech CSE (AI & ML),2,Programming for Problem Solving,Variables and Data Types,3,11,8,3,72.7,Low,7
+AIML0958,Student_0958,B.Tech CSE (AI & ML),4,Deep Learning,Neural Networks,1,11,5,6,45.5,High,8
+AIML0959,Student_0959,B.Tech CSE (AI & ML),6,Object Oriented Programming,Classes and Objects,3,11,5,6,45.5,High,2
+AIML0960,Student_0960,B.Tech CSE (AI & ML),3,Artificial Intelligence,Search Algorithms,3,8,1,7,12.5,High,23
+AIML0961,Student_0961,B.Tech CSE (AI & ML),3,Machine Learning,Regression and Classification,1,5,0,5,0,High,6
+AIML0962,Student_0962,B.Tech CSE (AI & ML),7,Data Structures,Stacks and Queues,1,12,7,5,58.3,Medium,3
+AIML0963,Student_0963,B.Tech CSE (AI & ML),6,Machine Learning,Regression and Classification,3,14,9,5,64.3,Medium,7
+AIML0964,Student_0964,B.Tech CSE (AI & ML),3,Machine Learning,Regression and Classification,1,15,14,1,93.3,Low,20
+AIML0965,Student_0965,B.Tech CSE (AI & ML),4,Programming for Problem Solving,Loops and Conditions,3,5,3,2,60,Medium,14
+AIML0966,Student_0966,B.Tech CSE (AI & ML),7,Data Structures,Arrays and Linked Lists,2,14,6,8,42.9,High,15
+AIML0967,Student_0967,B.Tech CSE (AI & ML),4,Data Structures,Stacks and Queues,2,5,0,5,0,High,11
+AIML0968,Student_0968,B.Tech CSE (AI & ML),6,Artificial Intelligence,Search Algorithms,3,15,1,14,6.7,High,11
+AIML0969,Student_0969,B.Tech CSE (AI & ML),7,Object Oriented Programming,Inheritance and Polymorphism,3,9,4,5,44.4,High,4
+AIML0970,Student_0970,B.Tech CSE (AI & ML),6,Programming for Problem Solving,Loops and Conditions,1,13,1,12,7.7,High,12
+AIML0971,Student_0971,B.Tech CSE (AI & ML),4,Programming for Problem Solving,Variables and Data Types,3,12,7,5,58.3,Medium,5
+AIML0972,Student_0972,B.Tech CSE (AI & ML),1,Computer Networks,TCP/IP Model,3,9,4,5,44.4,High,4
+AIML0973,Student_0973,B.Tech CSE (AI & ML),7,Object Oriented Programming,Classes and Objects,1,9,7,2,77.8,Low,6
+AIML0974,Student_0974,B.Tech CSE (AI & ML),8,Object Oriented Programming,Inheritance and Polymorphism,1,10,1,9,10,High,21
+AIML0975,Student_0975,B.Tech CSE (AI & ML),6,Machine Learning,Regression and Classification,1,14,13,1,92.9,Low,16
+AIML0976,Student_0976,B.Tech CSE (AI & ML),5,Data Structures,Arrays and Linked Lists,3,11,2,9,18.2,High,13
+AIML0977,Student_0977,B.Tech CSE (AI & ML),2,Machine Learning,Regression and Classification,2,8,4,4,50,Medium,3
+AIML0978,Student_0978,B.Tech CSE (AI & ML),7,Natural Language Processing,Text Processing,2,9,6,3,66.7,Medium,15
+AIML0979,Student_0979,B.Tech CSE (AI & ML),7,Artificial Intelligence,Search Algorithms,3,6,0,6,0,High,2
+AIML0980,Student_0980,B.Tech CSE (AI & ML),6,Operating Systems,Processes and Threads,2,15,7,8,46.7,High,15
+AIML0981,Student_0981,B.Tech CSE (AI & ML),7,Object Oriented Programming,Classes and Objects,1,9,7,2,77.8,Low,2
+AIML0982,Student_0982,B.Tech CSE (AI & ML),5,Natural Language Processing,Text Processing,2,5,3,2,60,Medium,9
+AIML0983,Student_0983,B.Tech CSE (AI & ML),5,Programming for Problem Solving,Loops and Conditions,2,9,9,0,100,Low,3
+AIML0984,Student_0984,B.Tech CSE (AI & ML),6,Deep Learning,Neural Networks,3,15,0,15,0,High,4
+AIML0985,Student_0985,B.Tech CSE (AI & ML),5,Object Oriented Programming,Inheritance and Polymorphism,1,13,12,1,92.3,Low,18
+AIML0986,Student_0986,B.Tech CSE (AI & ML),8,Object Oriented Programming,Classes and Objects,1,13,0,13,0,High,4
+AIML0987,Student_0987,B.Tech CSE (AI & ML),4,Programming for Problem Solving,Loops and Conditions,3,15,14,1,93.3,Low,6
+AIML0988,Student_0988,B.Tech CSE (AI & ML),3,Natural Language Processing,Text Processing,1,9,5,4,55.6,Medium,23
+AIML0989,Student_0989,B.Tech CSE (AI & ML),1,Machine Learning,Regression and Classification,2,10,10,0,100,Low,19
+AIML0990,Student_0990,B.Tech CSE (AI & ML),7,Object Oriented Programming,Classes and Objects,1,10,1,9,10,High,3
+AIML0991,Student_0991,B.Tech CSE (AI & ML),8,Data Structures,Arrays and Linked Lists,2,14,7,7,50,Medium,2
+AIML0992,Student_0992,B.Tech CSE (AI & ML),1,Artificial Intelligence,Search Algorithms,1,10,1,9,10,High,14
+AIML0993,Student_0993,B.Tech CSE (AI & ML),8,Mathematics for AI,Linear Algebra,3,5,3,2,60,Medium,6
+AIML0994,Student_0994,B.Tech CSE (AI & ML),6,Data Structures,Stacks and Queues,2,12,9,3,75,Low,9
+AIML0995,Student_0995,B.Tech CSE (AI & ML),8,Deep Learning,Neural Networks,2,7,5,2,71.4,Low,2
+AIML0996,Student_0996,B.Tech CSE (AI & ML),3,Data Structures,Arrays and Linked Lists,1,7,7,0,100,Low,16
+AIML0997,Student_0997,B.Tech CSE (AI & ML),1,Database Management Systems,SQL and Joins,1,9,1,8,11.1,High,15
+AIML0998,Student_0998,B.Tech CSE (AI & ML),6,Programming for Problem Solving,Variables and Data Types,2,12,3,9,25,High,13
+AIML0999,Student_0999,B.Tech CSE (AI & ML),1,Computer Networks,TCP/IP Model,2,8,1,7,12.5,High,14
+AIML1000,Student_1000,B.Tech CSE (AI & ML),4,Programming for Problem Solving,Loops and Conditions,2,11,2,9,18.2,High,25

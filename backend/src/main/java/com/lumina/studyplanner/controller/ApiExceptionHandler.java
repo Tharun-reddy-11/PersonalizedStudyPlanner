@@ -1,0 +1,3 @@
+package com.lumina.studyplanner.controller;
+import org.springframework.http.*;import org.springframework.web.bind.annotation.*;import java.util.*;
+@RestControllerAdvice public class ApiExceptionHandler {@ExceptionHandler({IllegalArgumentException.class,NoSuchElementException.class}) ResponseEntity<Map<String,String>> input(Exception e){return ResponseEntity.badRequest().body(Map.of("message",e.getMessage()));}@ExceptionHandler(Exception.class) ResponseEntity<Map<String,String>> unknown(Exception e){return ResponseEntity.status(500).body(Map.of("message","The request could not be completed."));}}
